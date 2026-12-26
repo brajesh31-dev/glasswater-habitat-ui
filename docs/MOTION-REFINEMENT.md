@@ -40,4 +40,6 @@ Ocean Lens Zoom: exact hosted 1–3× crop and reverse verified, corrected the r
 
 Hermit Pagination: hosted page state worked but crab layer was absent; a six-argument canvas ellipse caused a runtime error. Corrected the complete ellipse signature and added a nonempty visible-specimen pixel assertion.
 
+Reef Color Loupe: actual turquoise and violet pixel samples manually verified, plus exact image-pixel tests. Asynchronous first decode now announces the valid initial form value instead of leaving the demo readout blank.
+
 New controls should be designed as aquatic mechanisms FIRST, with a clear functional storyboard before producing code. Evaluate one at a time against the above gate. Complete and release this kit before beginning the next reference set.

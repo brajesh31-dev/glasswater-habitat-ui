@@ -35,3 +35,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Seahorse Bookmark | `npm install @brajesh31-dev/glass-seahorse-bookmark` | `<glass-seahorse-bookmark>` |
 | Anemone Disclosure | `npm install @brajesh31-dev/glass-anemone-disclosure` | `<glass-anemone-disclosure>` |
 | Cuttlefish Copy | `npm install @brajesh31-dev/glass-ink-copy` | `<glass-ink-copy>` |
+| Specimen Bubble Filter | `npm install @brajesh31-dev/glass-bubble-filter` | `<glass-bubble-filter>` |

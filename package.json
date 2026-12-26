@@ -12,6 +12,7 @@
   "exports": {
     "./glass-buoy-check": "./controls/glass-buoy-check.js",
     "./glass-clarity-sweep": "./controls/glass-clarity-sweep.js",
+    "./glass-coral-choice": "./controls/glass-coral-choice.js",
     "./glass-density-target": "./controls/glass-density-target.js",
     "./glass-feeding-action": "./controls/glass-feeding-action.js",
     "./glass-fill-progress": "./controls/glass-fill-progress.js",

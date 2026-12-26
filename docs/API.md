@@ -44,3 +44,6 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 
 ## Density Target
 `<glass-density-target name="density" value="1.015"></glass-density-target>` exposes numeric `value` (1.000–1.030, snapped to 0.001) and fixed three-digit `displayValue`. The native vertical range and decimal number input are synchronized; input/change propagate on user interaction. The displayed float is illustrative, not a calibrated instrument.
+
+## Circulation Valve
+`<glass-flow-valve name="flow" value="35"></glass-flow-valve>` accepts numeric `value` from 0–100, with integer percent steps and standard input/change events. The rotary gesture and keyboard operate the same underlying value. The illustration does not directly operate external hardware.

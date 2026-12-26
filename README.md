@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-31 of 63 planned controls. This number describes the source catalog, not release status.
+32 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -50,6 +50,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 29 | [Octopus Notice](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-octopus-notice) | Dismiss a real caller-supplied notice by touching the octopus aquarium or its close button. The original octopus withdraws into its own rock cave and comes back out on reopening; the notice becomes inaccessible immediately on dismissal. |
 | 30 | [Conch Volume](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-conch-volume) | Tap the original conch to play or pause a locally synthesized non-musical surf sound. Drag its moving wave rail to control real audio gain from silence to full volume; audio is off until explicitly enabled. |
 | 31 | [Daylight Cycle](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-daylight-cycle) | Scrub an actual 00:00–23:59 schedule or enter an exact time. The original aquarium dims into night, warms at dawn and dusk, and brightens through the day with moving underwater light and an independently swimming blue tang. |
+| 32 | [Puffer Strength Meter](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-puffer-strength) | An original pufferfish inflates and retracts according to a local length-and-variety practice estimate as sample password text changes. The form only returns a 0–4 illustrative score; no password is logged, stored or submitted, and the estimate is not a security guarantee. |
 
 ## Use
 

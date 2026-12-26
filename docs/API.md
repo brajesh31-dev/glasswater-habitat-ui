@@ -15,3 +15,7 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 ## Specimen Counter
 
 `glass-specimen-count`: integer value 0–6, default 3. `visibleCount` reports active specimens; exiting capsule sprites are not counted. Native number field, plus/minus buttons, change event, form reset and disabled state.
+
+## Clarity Sweep
+
+`glass-clarity-sweep`: integer 0–100 percentage clear, default 40. `dirtyPercentage` complements value to 100. Native range, input/change, actual form state and reset, optional contact sound.

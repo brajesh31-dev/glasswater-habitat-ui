@@ -28,3 +28,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Specimen File Intake | `npm install @brajesh31-dev/glass-file-intake` | `<glass-file-intake>` |
 | Optical Comparison | `npm install @brajesh31-dev/glass-optical-compare` | `<glass-optical-compare>` |
 | Sample Date Register | `npm install @brajesh31-dev/glass-date-register` | `<glass-date-register>` |
+| Specimen Vial Order | `npm install @brajesh31-dev/glass-vial-order` | `<glass-vial-order>` |

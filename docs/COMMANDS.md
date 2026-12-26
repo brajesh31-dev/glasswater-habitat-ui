@@ -11,3 +11,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Control | Short installation command | Custom element |
 |---|---|---|
 | Habitat Switch | `npm install @brajesh31-dev/glass-habitat-switch` | `<glass-habitat-switch>` |
+| Specimen Counter | `npm install @brajesh31-dev/glass-specimen-count` | `<glass-specimen-count>` |

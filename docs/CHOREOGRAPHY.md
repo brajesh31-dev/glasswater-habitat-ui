@@ -15,3 +15,6 @@ Drag the magnetized cleaner itself along the glass. A deterministically textured
 
 ## 04 — Specimen Finder
 The etched search surface is integral to the elongated glass channel. Cursor position determines the fish’s bounded horizontal destination using the measured query prefix. It turns, accelerates and settles; committing a search adds a short interruptible swim without altering query or results. The fish stays inside the glass. Empty results are represented honestly. Reduced motion preserves exact query, result set and resting position.
+
+## 05 — Habitat Tabs
+Selection immediately updates the real panel and state. The butterflyfish rises into the open shared corridor, changes direction, swims horizontally above the low dividers and settles within the chosen bay. A selection during transit re-plans from the current position; no crossing closed glass walls. Reduced motion goes straight to the selected resting bay.

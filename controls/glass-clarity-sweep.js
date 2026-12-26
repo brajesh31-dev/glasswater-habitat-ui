@@ -12,7 +12,7 @@ export class GlassClaritySweep extends HTMLElement{
  s.innerHTML=`<style>
  :host{display:block;width:min(100%,430px);font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:#344f4c}*{box-sizing:border-box}
  .cabinet{padding:10px 4px 4px}.labels{display:flex;justify-content:space-between;gap:9px;margin:0 8px;color:#55726a;font:650 10px system-ui;text-transform:uppercase;letter-spacing:.13em}
- .glass{position:relative;isolation:isolate;aspect-ratio:2.08;overflow:hidden;background:radial-gradient(ellipse at 50% 64%,#dfe6de 3%,transparent 70%);border-radius:13px;--v:40%;--cl:40%;--thumb:37%;cursor:ew-resize}
+ .glass{display:block;width:100%;position:relative;isolation:isolate;aspect-ratio:2.08;overflow:hidden;background:radial-gradient(ellipse at 50% 64%,#dfe6de 3%,transparent 70%);border-radius:13px;--v:40%;--cl:40%;--thumb:37%;cursor:ew-resize}
  .vessel{position:absolute;left:0;top:14%;width:100%;height:auto;pointer-events:none;user-select:none}
  .front{position:absolute;left:8%;right:8%;top:30%;height:40%;overflow:hidden;border-radius:10px;pointer-events:none}
  .algae{position:absolute;inset:0;width:100%;height:100%;clip-path:inset(0 0 0 var(--cl));mix-blend-mode:multiply;opacity:.83;transition:clip-path .14s linear}

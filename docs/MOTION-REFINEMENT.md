@@ -20,7 +20,7 @@ The kit is a living aquarium collection, not a generic control catalog wearing g
 | Vial Order | Lift height and slide need stronger physical depth | Revised: velocity-dependent lift, tilt and slosh, preview reordering before commit, damped settle. Accessible DOM ordering remains exact. |
 | Water Clock | Static liquid edges | Revised: coupled menisci, neck droplets, lower impact ripples and reverse transfer on reset; exact pause. |
 | Coral Choice | Capsule selection needs fluid response | Revised: stronger capsule lift, independently rendered shrimp movement within each tank, contained meniscus displacement, bubbling and settling. |
-| File Intake | Dry paper metaphor | A sealed aquatic record carrier inserted in the glass dock, local File state and ejection remain real. |
+| File Intake | Dry paper metaphor | Revised: separate sealed carrier enters an open-top aquarium, generates bounded water ripples and droplets, settles into a cradle; retains actual File state. |
 | Optical Comparison | Brass frame and static labels | Exact independently aligned scene comparison with physically motivated divider reflection; no fake sensor data. |
 | Density Target / Tide Band | Narrow or abrupt motion | Smooth physical float/guide stops and true exact values. |
 

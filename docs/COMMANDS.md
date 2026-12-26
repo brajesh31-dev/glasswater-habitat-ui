@@ -29,3 +29,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Optical Comparison | `npm install @brajesh31-dev/glass-optical-compare` | `<glass-optical-compare>` |
 | Sample Date Register | `npm install @brajesh31-dev/glass-date-register` | `<glass-date-register>` |
 | Specimen Vial Order | `npm install @brajesh31-dev/glass-vial-order` | `<glass-vial-order>` |
+| Chromatic Jellyfish | `npm install @brajesh31-dev/glass-chromatic-jelly` | `<glass-chromatic-jelly>` |

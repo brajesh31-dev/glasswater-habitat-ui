@@ -46,3 +46,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Reef Color Loupe | `npm install @brajesh31-dev/glass-color-loupe` | `<glass-color-loupe>` |
 | Sea Glass Tags | `npm install @brajesh31-dev/glass-sea-glass-tags` | `<glass-sea-glass-tags>` |
 | Nautilus Steps | `npm install @brajesh31-dev/glass-nautilus-steps` | `<glass-nautilus-steps>` |
+| Tidepool Scrubber | `npm install @brajesh31-dev/glass-tide-scrubber` | `<glass-tide-scrubber>` |

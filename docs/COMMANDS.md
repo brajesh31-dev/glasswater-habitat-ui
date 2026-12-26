@@ -45,3 +45,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Manta Heading | `npm install @brajesh31-dev/glass-manta-heading` | `<glass-manta-heading>` |
 | Reef Color Loupe | `npm install @brajesh31-dev/glass-color-loupe` | `<glass-color-loupe>` |
 | Sea Glass Tags | `npm install @brajesh31-dev/glass-sea-glass-tags` | `<glass-sea-glass-tags>` |
+| Nautilus Steps | `npm install @brajesh31-dev/glass-nautilus-steps` | `<glass-nautilus-steps>` |

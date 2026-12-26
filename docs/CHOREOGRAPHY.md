@@ -24,3 +24,6 @@ A hollow pearlescent float is tethered inside the glass cube. Checking releases 
 
 ## 07 — Feeding Action
 The activation position in the glass determines the local feed location. Food particles descend; the two tangs turn and swim toward the selected spot. While the actual local cycle or caller-owned busy flag is active, the native button is disabled. On completion the fish return to their separate resting stations. Keyboard activation uses center; reduced motion preserves busy/completion without animation. Reset cancels any pending local cycle.
+
+## 08 — Glass Fill Progress
+The application supplies the measured value through a clamped property or attribute. The native progress element and numeric reading change immediately. A temporary stream and an elastic meniscus raise the actual liquid plane; decreasing the value drains it from the current visual position. At rest the level is exact and the stream disappears. The optional demonstration buttons are explicit local value adjustments, not fabricated work. Reduced motion and offscreen rendering snap exactly.

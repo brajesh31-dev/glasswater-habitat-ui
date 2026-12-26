@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-22 of 63 planned controls. This number describes the source catalog, not release status.
+23 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -41,6 +41,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 20 | [Chromatic Jellyfish](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-chromatic-jelly) | Choose a real hue for an original glass jellyfish aquarium. Continuous spectral mixing illuminates the independently moving moon jellyfish, whose bell pulses and oral arms lag behind the contraction; exact CSS color is submitted. |
 | 21 | [Pearl Password](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-password) | The pearl oyster is the actual visibility button: its hinged shell opens to reveal the pearl as the native password becomes visible; it closes and hides the field immediately on reversal. No storage or logging. |
 | 22 | [Sea Star Rating](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-sea-star-rating) | Choose one of five arms of an original ochre sea star to submit a real 0–5 rating. The chosen arms flex and color along their radial axes with small water ripples; reverse by choosing a lower arm or clear at the centre. |
+| 23 | [Seahorse Bookmark](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-seahorse-bookmark) | Touch the original aquatic habitat to save or remove a real bookmark state. A separate golden seahorse swims toward its holdfast, eases its curled tail around the branch, and releases back into the water when unchecked. |
 
 ## Use
 

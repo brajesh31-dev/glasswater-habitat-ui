@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-55 of 63 planned controls. This number describes the source catalog, not release status.
+56 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -74,6 +74,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 53 | [Urchin Shortcut](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-urchin-shortcut) | Record a real local keyboard chord only while the native button is armed. An original urchin extends independent radial spine sectors to respond to modifier keys; Escape and blur cancel, Clear resets, and the exact chord is submitted. No global registration. |
 | 54 | [Glass Split Pane](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-split-pane) | Resize two genuine caller-slotted content panes with the original transparent divider, keyboard arrows or exact native number field. The pane widths and form value are real; the displaced light ripples while existing content stays intact. |
 | 55 | [Ammonite History](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-ammonite-history) | Record genuine bounded snapshots, undo, redo or scrub the actual history cursor. A pearly original ammonite spiral winds and unwinds with the exact record; new snapshots correctly invalidate a discarded redo branch. |
+| 56 | [Specimen Seal Dialog](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-specimen-seal) | Lift an original ceramic closure to open a genuine native confirmation dialog with focus containment and Escape cancellation. Confirm seats the lid and changes the actual form state; Undo reverses the seal. |
 
 ## Use
 

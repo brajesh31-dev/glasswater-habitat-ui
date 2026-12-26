@@ -32,4 +32,6 @@ Chromatic Jellyfish: hosted spectrum moved both directions with exact hex form v
 
 Pearl Password: direct hinge opening and closing tested with synthetic text; demo readout remained redacted. Sea Star Rating: direct arm hit, reversal 3→1 and centre 0 verified in live gallery; numeric target labels aligned with actual arm-tip hit areas.
 
+Anemone Disclosure: hosted direct click and reverse verified; reserved summary height and native content-height transition keep the moving specimen stable while the panel changes.
+
 New controls should be designed as aquatic mechanisms FIRST, with a clear functional storyboard before producing code. Evaluate one at a time against the above gate. Complete and release this kit before beginning the next reference set.

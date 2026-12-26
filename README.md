@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-18 of 63 planned controls. This number describes the source catalog, not release status.
+19 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -37,6 +37,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 16 | [Specimen File Intake](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-file-intake) | Choose or drop a local record into the brass-and-glass intake dock. A document descends into its window only after validation; removal ejects it. The actual File object is retained for form use, without uploading. |
 | 17 | [Optical Comparison](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-optical-compare) | Two aligned original underwater image layers appear through a brass optical frame. Drag its moving glass divider to reveal the precise split, reverse smoothly, or swap the paired views. |
 | 18 | [Sample Date Register](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-date-register) | Three independently rolling frosted-glass drums are actual native day, month and year selects. Calendar logic clamps invalid days after month/year changes, including leap-year boundaries. |
+| 19 | [Specimen Vial Order](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-vial-order) | Drag actual individual glass vials along their archive rack, or select and shift them with keyboard controls. The underlying ordered record changes exactly; one-step Undo restores a previous order. |
 
 ## Use
 

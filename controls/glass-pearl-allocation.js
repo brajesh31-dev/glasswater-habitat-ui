@@ -22,7 +22,7 @@ export class GlassPearlAllocation extends HTMLElement{
  .hit:focus-visible{outline:2px solid #49756f;outline-offset:3px}.hit:disabled{cursor:default}
  .shine{position:absolute;inset:28% 4% 27%;background:linear-gradient(109deg,transparent 8%,#fff4 12%,transparent 17%,transparent 86%,#f0fff328 90%,transparent 94%);mix-blend-mode:screen;pointer-events:none}
  .counts{display:flex;justify-content:space-between;gap:7px;color:#56786b;font:650 10px ui-monospace,monospace;letter-spacing:.03em;margin:-15px 10px 9px;position:relative}
- .rail{height:14px;position:relative;margin:0 12px;border:1px solid #96b2a4;background:linear-gradient(#dbe6d9,#f0f5ed);box-shadow:inset 0 1px 2px #6a8f805e;border-radius:8px;--fraction:.5}
+ .rail{display:block;height:14px;position:relative;margin:0 12px;border:1px solid #96b2a4;background:linear-gradient(#dbe6d9,#f0f5ed);box-shadow:inset 0 1px 2px #6a8f805e;border-radius:8px;--fraction:.5}
  .rail:before{content:"";position:absolute;left:0;top:0;bottom:0;width:calc(var(--fraction)*100%);border-radius:8px;background:linear-gradient(90deg,#a5c9b5,#719785)}
  .knob{position:absolute;left:calc(10px + (100% - 20px)*var(--fraction));top:50%;transform:translate(-50%,-50%);border:1px solid #8ca998;border-radius:50%;width:20px;height:20px;background:radial-gradient(circle at 34% 30%,#fffef6,#e1e7d9 52%,#98b0a0);box-shadow:0 2px 3px #365c4e55;pointer-events:none}
  input{appearance:none;position:absolute;inset:-5px 0;width:100%;height:24px;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}input::-webkit-slider-thumb{appearance:none;width:20px;height:24px;background:transparent}input::-moz-range-thumb{width:20px;height:24px;background:transparent;border:0}

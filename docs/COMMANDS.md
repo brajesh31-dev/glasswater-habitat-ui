@@ -57,3 +57,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Moonpool Date Span | `npm install @brajesh31-dev/glass-date-span` | `<glass-date-span>` |
 | Crab Tooltip | `npm install @brajesh31-dev/glass-crab-tooltip` | `<glass-crab-tooltip>` |
 | Octopus Format | `npm install @brajesh31-dev/glass-octopus-format` | `<glass-octopus-format>` |
+| Nudibranch Position | `npm install @brajesh31-dev/glass-nudibranch-position` | `<glass-nudibranch-position>` |

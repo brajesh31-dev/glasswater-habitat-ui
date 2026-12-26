@@ -37,3 +37,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Cuttlefish Copy | `npm install @brajesh31-dev/glass-ink-copy` | `<glass-ink-copy>` |
 | Specimen Bubble Filter | `npm install @brajesh31-dev/glass-bubble-filter` | `<glass-bubble-filter>` |
 | Ocean Lens Zoom | `npm install @brajesh31-dev/glass-ocean-lens` | `<glass-ocean-lens>` |
+| Hermit Pagination | `npm install @brajesh31-dev/glass-hermit-pagination` | `<glass-hermit-pagination>` |

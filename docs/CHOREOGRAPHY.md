@@ -48,3 +48,6 @@ Two brass stops travel independently on opposite guide rods. The clear green ban
 
 ## 15 — Etched Specimen Label
 The editable name is physically embedded in an original frosted-glass tag. As text length grows, the condensation wipe travels across the plate, reversing on deletion. Exact entered text remains native and form-associated; required validation and clearing are genuine, and no storage or network write is implied.
+
+## 16 — Specimen File Intake
+The brass slot is the real file chooser and drop target. Valid selection lowers a physical paper record into its glass window, preserving its actual name and byte size. Invalid types or excessive size do not replace an existing valid record. Removal ejects the same paper; reset empties the dock. No data leaves the browser; the actual File object is held for the surrounding form.

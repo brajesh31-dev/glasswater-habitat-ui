@@ -50,3 +50,6 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 
 ## Water Clock
 `<glass-water-clock name="remaining" duration="15"></glass-water-clock>` has integer duration (1–3600 seconds), read-only `value` (remaining seconds), `running`, `remainingFraction`, and methods `start()`, `pause()`, `reset()`. Emits input per remaining-second update and a composed `complete` event once per completed countdown.
+
+## Coral Specimen Choice
+`<glass-coral-choice name="specimen" value="branch"></glass-coral-choice>` accepts `branch`, `fan`, or `brain`. The native radio group handles arrows and selection. User changes emit composed input/change; form reset restores the configured initial choice.

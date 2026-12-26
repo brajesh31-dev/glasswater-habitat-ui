@@ -56,6 +56,7 @@
     "./glass-specimen-count": "./controls/glass-specimen-count.js",
     "./glass-specimen-finder": "./controls/glass-specimen-finder.js",
     "./glass-specimen-label": "./controls/glass-specimen-label.js",
+    "./glass-specimen-seal": "./controls/glass-specimen-seal.js",
     "./glass-split-pane": "./controls/glass-split-pane.js",
     "./glass-sponge-notes": "./controls/glass-sponge-notes.js",
     "./glass-thermal-conversion": "./controls/glass-thermal-conversion.js",

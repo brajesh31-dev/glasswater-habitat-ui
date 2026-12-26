@@ -23,3 +23,7 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 ## Specimen Finder
 
 `glass-specimen-finder`: query string up to 80 characters; configurable items array of up to 30 strings; `results` getter returns exact case-insensitive substring matches. Enter fires a composed search CustomEvent with query and matching labels; no network. Native search input and actual form value.
+
+## Habitat Tabs
+
+`glass-habitat-tabs`: enum lagoon/grass/reef, default lagoon. Named slots for the actual tab panels; accessible roving focus, arrows/Home/End, form association, change event. Read-only specimenPosition and phase report the visual state.

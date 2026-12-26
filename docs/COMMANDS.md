@@ -34,3 +34,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Sea Star Rating | `npm install @brajesh31-dev/glass-sea-star-rating` | `<glass-sea-star-rating>` |
 | Seahorse Bookmark | `npm install @brajesh31-dev/glass-seahorse-bookmark` | `<glass-seahorse-bookmark>` |
 | Anemone Disclosure | `npm install @brajesh31-dev/glass-anemone-disclosure` | `<glass-anemone-disclosure>` |
+| Cuttlefish Copy | `npm install @brajesh31-dev/glass-ink-copy` | `<glass-ink-copy>` |

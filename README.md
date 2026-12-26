@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-15 of 63 planned controls. This number describes the source catalog, not release status.
+16 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -34,6 +34,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 13 | [Coral Specimen Choice](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-coral-choice) | Three individually pictured original specimen capsules act as native radio buttons. The selected specimen lifts out of its tray and a brass carriage repositions underneath it; changing choice reverses the lift. |
 | 14 | [Tide Band](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-tide-band) | Two independently adjustable brass limit stops delimit a real selected range inside the original glass gauge. Constrained native sliders preserve a minimum five-point gap and exact lower/upper values. |
 | 15 | [Etched Specimen Label](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-specimen-label) | Enter a genuine specimen name directly on a frosted optical-glass plate. The moisture wipe advances and reverses with text length, with character limits, required validation, and clear/reset. |
+| 16 | [Specimen File Intake](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-file-intake) | Choose or drop a local record into the brass-and-glass intake dock. A document descends into its window only after validation; removal ejects it. The actual File object is retained for form use, without uploading. |
 
 ## Use
 

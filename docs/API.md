@@ -38,3 +38,6 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 
 ## Glass Fill Progress
 `<glass-fill-progress value="35" name="progress"></glass-fill-progress>` exposes numeric `value` (0–100) and read-only `visualValue`. Set the property from actual measured progress. Add `demo` only to expose local ±20% controls; these dispatch standard input/change events. The native progress element and form submission preserve exact supplied values.
+
+## Tethered Hold Confirm
+`<glass-hold-confirm name="confirmed"></glass-hold-confirm>` exposes Boolean `checked` and `value`, numeric `duration` in milliseconds (500–5000), and read-only `holdProgress`. Confirm and Undo emit standard input/change and a corresponding composed custom event. Setting the value externally does not emit events. The untimed review path is equivalent to holding.

@@ -13,6 +13,7 @@
     "./glass-buoy-check": "./controls/glass-buoy-check.js",
     "./glass-clarity-sweep": "./controls/glass-clarity-sweep.js",
     "./glass-feeding-action": "./controls/glass-feeding-action.js",
+    "./glass-fill-progress": "./controls/glass-fill-progress.js",
     "./glass-habitat-switch": "./controls/glass-habitat-switch.js",
     "./glass-habitat-tabs": "./controls/glass-habitat-tabs.js",
     "./glass-specimen-count": "./controls/glass-specimen-count.js",

@@ -43,3 +43,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Daylight Cycle | `npm install @brajesh31-dev/glass-daylight-cycle` | `<glass-daylight-cycle>` |
 | Puffer Strength Meter | `npm install @brajesh31-dev/glass-puffer-strength` | `<glass-puffer-strength>` |
 | Manta Heading | `npm install @brajesh31-dev/glass-manta-heading` | `<glass-manta-heading>` |
+| Reef Color Loupe | `npm install @brajesh31-dev/glass-color-loupe` | `<glass-color-loupe>` |

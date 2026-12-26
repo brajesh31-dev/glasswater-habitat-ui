@@ -486,4 +486,4 @@ An original ceramic specimen tray and archival clasp make the final record-revie
 - Readable properties: `value`, `snapshot`, `visualSeal`.
 - Custom events: `confirm-record`.
 
-review(), confirm(), undo() act on actual current local record; snapshot is a copy of the confirmed label/count. Editing invalidates approval.
+review(), confirm(), undo() act on actual current local record; snapshot is a copy of the confirmed label/count. Editing invalidates approval. The fixed tray imagery is illustrative; the record count is the native number value.

@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-60 of 63 planned controls. This number describes the source catalog, not release status.
+61 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -79,6 +79,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 58 | [Dive Chronograph](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-dive-chronograph) | An original silver dive chronograph tracks real monotonic elapsed time. Tap its glass to start, pause or resume; capture measured cumulative laps, then reset with a genuine backward mechanical sweep. The exact elapsed milliseconds and laps are submitted. |
 | 59 | [Reading Loupe](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-reading-loupe) | Slide an original optical ring along the native range. Real caller-supplied sample text resizes from 75% to 200%, with accessible fine step controls and exact form value; the physical ring rolls with movement and returns on reset. |
 | 60 | [Pipefish Motion](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-pipefish-motion) | Three genuine radio choices set a local animation preference. An original pipefish changes swim speed, gradually comes to rest and resumes from the same phase; the device reduced-motion setting always overrides decorative movement. |
+| 61 | [Sample Retrieval](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-sample-retrieval) | An original pulley raises a marine sample only when a genuine caller-supplied asynchronous task runs and resolves. Cancel aborts its signal; a late result cannot overwrite cancellation. Failure lowers the vial and enables retry. The gallery uses a clearly labeled local example. |
 
 ## Use
 

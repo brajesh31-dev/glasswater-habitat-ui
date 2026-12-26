@@ -47,6 +47,7 @@
     "./glass-optical-compare": "./controls/glass-optical-compare.js",
     "./glass-password": "./controls/glass-password.js",
     "./glass-pearl-allocation": "./controls/glass-pearl-allocation.js",
+    "./glass-pipefish-motion": "./controls/glass-pipefish-motion.js",
     "./glass-puffer-strength": "./controls/glass-puffer-strength.js",
     "./glass-reading-loupe": "./controls/glass-reading-loupe.js",
     "./glass-reef-crop": "./controls/glass-reef-crop.js",

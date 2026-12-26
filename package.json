@@ -66,6 +66,7 @@
     "./glass-sponge-notes": "./controls/glass-sponge-notes.js",
     "./glass-thermal-conversion": "./controls/glass-thermal-conversion.js",
     "./glass-tide-band": "./controls/glass-tide-band.js",
+    "./glass-tide-brush": "./controls/glass-tide-brush.js",
     "./glass-tide-scrubber": "./controls/glass-tide-scrubber.js",
     "./glass-turtle-wayfinding": "./controls/glass-turtle-wayfinding.js",
     "./glass-urchin-shortcut": "./controls/glass-urchin-shortcut.js",

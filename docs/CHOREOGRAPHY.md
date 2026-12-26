@@ -33,3 +33,6 @@ The actual weighted porcelain seal is suspended on a brass guide. Holding the co
 
 ## 10 — Density Target
 The vertical sample column is the actual native range, synchronized with an exact decimal entry. The glass hydrometer stem rises slightly as relative density increases and settles through an elastic return; it reverses from its current position. The number is explicitly a nominal target, never an invented sensor reading. Every 0.001 step and both boundaries are preserved in the form.
+
+## 11 — Circulation Valve
+Rotate the brass control around its actual center. A bounded 270-degree sweep maps to 0–100 percent; the native range preserves exact keyboard input, and the valve remains at its selected angle on release. Clear-pipe tracer velocity reflects the selected flow, stops at zero and pauses offscreen. It is a setpoint visualization, not a fabricated pump measurement.

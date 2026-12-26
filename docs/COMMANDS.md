@@ -55,3 +55,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Shell Sort | `npm install @brajesh31-dev/glass-shell-sort` | `<glass-shell-sort>` |
 | Thermal Conversion | `npm install @brajesh31-dev/glass-thermal-conversion` | `<glass-thermal-conversion>` |
 | Moonpool Date Span | `npm install @brajesh31-dev/glass-date-span` | `<glass-date-span>` |
+| Crab Tooltip | `npm install @brajesh31-dev/glass-crab-tooltip` | `<glass-crab-tooltip>` |

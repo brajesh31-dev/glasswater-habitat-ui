@@ -9,3 +9,6 @@
 
 ## 02 — Specimen Counter
 The count changes immediately; each new individual enters via the open upper rim in a transparent transfer cup. Releasing an individual raises the cup above the rim; it does not pass through the glass wall. Fast reversals reuse the active specimen and redirect its trajectory. At rest, independent bounded swimming and fin strip deformation distinguish each fish; reduced motion renders exact count at fixed stations.
+
+## 03 — Clarity Sweep
+Drag the magnetized cleaner itself along the glass. A deterministically textured algae film is clipped to the actual remaining surface and a localized wet edge responds during movement. The physical thumb advances continuously with pointer input, easing briefly for keyboard steps; reverse restores film exactly as the selected clarity decreases. Reduced motion disables transitional effects; actual value remains unchanged.

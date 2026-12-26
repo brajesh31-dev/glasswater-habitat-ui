@@ -60,3 +60,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Nudibranch Position | `npm install @brajesh31-dev/glass-nudibranch-position` | `<glass-nudibranch-position>` |
 | Lanternfish Email | `npm install @brajesh31-dev/glass-lanternfish-email` | `<glass-lanternfish-email>` |
 | Sea Glass Contrast | `npm install @brajesh31-dev/glass-sea-glass-contrast` | `<glass-sea-glass-contrast>` |
+| Coral Branch Check | `npm install @brajesh31-dev/glass-coral-branch-check` | `<glass-coral-branch-check>` |

@@ -47,7 +47,7 @@ The real radio labels are three independent visual glass specimen capsules. Choo
 Two brass stops travel independently on opposite guide rods. The clear green band between their etched level lines represents the real permitted interval, not a sensor reading. Move either stop to narrow or expand the band; a five-point minimum gap prevents crossing. The native inputs provide exact keyboard values, and reduced motion removes the short collar transition.
 
 ## 15 — Etched Specimen Label
-The editable name is physically embedded in an original frosted-glass tag. As text length grows, the condensation wipe travels across the plate, reversing on deletion. Exact entered text remains native and form-associated; required validation and clearing are genuine, and no storage or network write is implied.
+The editable label is embedded in the frosted lower strip of a living observation tank. A separately rendered nerite snail creeps along the glass edge, clearing condensation proportional to actual text length. Measured value changes immediately; the snail accelerates, turns, reverses from the current position and settles on the bounded path. Reduced motion snaps to the same precise endpoint. The earlier plain plate is retained as an archived material study, not used by the active control. No storage or network write is implied.
 
 ## 16 — Specimen File Intake
 The brass slot is the real file chooser and drop target. Valid selection lowers a physical paper record into its glass window, preserving its actual name and byte size. Invalid types or excessive size do not replace an existing valid record. Removal ejects the same paper; reset empties the dock. No data leaves the browser; the actual File object is held for the surrounding form.
@@ -56,7 +56,7 @@ The brass slot is the real file chooser and drop target. Valid selection lowers 
 Two aligned original illustrative observation images are actual separate layers. The glass blade moves along the exact native range, with a brass grip and restrained reflection. Dragging reveals one image without scaling it; swapping reverses the source mapping without changing the split. Both extremes preserve full images, keyboard steps preserve exact percentages.
 
 ## 18 — Sample Date Register
-Three native date-part controls occupy their own frosted cylindrical drums. Selecting a part rolls its actual value into the viewing window, showing the adjacent values quietly. Day is constrained to the exact Gregorian month/year; changing from a leap-year February 29 to a non-leap year settles at February 28. Rapid adjustments cancel each prior roll.
+Three native date-part controls occupy submerged opalescent ceramic cylinders in separate connected glass water chambers. Selecting a part rotates the previous value away and rolls the new value in with an eased cylindrical settle; tiny bubbles rise to the waterline in that exact bay. The former dry brass register art remains an archived material study. Day is constrained to the exact Gregorian month/year; changing from a leap-year February 29 to a non-leap year settles at February 28. Rapid adjustments cancel each prior roll.
 
 ## 19 — Specimen Vial Order
 Lift an individual vial by dragging it: the glass vessel travels above the rack, then the real ordered record changes at the target slot. Other vials slide to their new positions rather than being duplicated. Arrow keys move the selected vial, explicit move controls provide an alternative, and Undo restores the previous arrangement.

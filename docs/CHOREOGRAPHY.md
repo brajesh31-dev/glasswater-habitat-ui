@@ -12,3 +12,6 @@ The count changes immediately; each new individual enters via the open upper rim
 
 ## 03 — Clarity Sweep
 Drag the magnetized cleaner itself along the glass. A deterministically textured algae film is clipped to the actual remaining surface and a localized wet edge responds during movement. The physical thumb advances continuously with pointer input, easing briefly for keyboard steps; reverse restores film exactly as the selected clarity decreases. Reduced motion disables transitional effects; actual value remains unchanged.
+
+## 04 — Specimen Finder
+The etched search surface is integral to the elongated glass channel. Cursor position determines the fish’s bounded horizontal destination using the measured query prefix. It turns, accelerates and settles; committing a search adds a short interruptible swim without altering query or results. The fish stays inside the glass. Empty results are represented honestly. Reduced motion preserves exact query, result set and resting position.

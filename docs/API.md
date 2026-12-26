@@ -11,3 +11,7 @@ Native form associated custom element, no runtime dependencies.
 - sound enabled locally by an independent optional button (default silent).
 
 The visual state does not delay or modify the submitted value. Use `name` to include it in a form.
+
+## Specimen Counter
+
+`glass-specimen-count`: integer value 0–6, default 3. `visibleCount` reports active specimens; exiting capsule sprites are not counted. Native number field, plus/minus buttons, change event, form reset and disabled state.

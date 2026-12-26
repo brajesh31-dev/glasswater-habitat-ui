@@ -56,3 +56,6 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 
 ## Tide Band
 `<glass-tide-band name="band" lower="25" upper="75"></glass-tide-band>` exposes numeric `lower`, `upper` and pair `value` (serialized as a JSON array in forms). Bounds are clamped to 0–100 and maintain a minimum five-point gap. Pair assignments sort reversed input; each individual limit constrains against the other.
+
+## Etched Specimen Label
+`<glass-specimen-label name="label" maxlength="32" required></glass-specimen-label>` exposes string `value` and numeric `maxLength` (1–120). Standard input/change events, composition-aware native entry, form reset, and optional required validation are supported.

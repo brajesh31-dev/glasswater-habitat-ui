@@ -6,3 +6,6 @@
 - Settle: actual right station, colored indicator and visible status. Form value changes exactly once at activation, never delayed by animation.
 - Reverse while moving: target changes immediately; damped velocity and orientation approach the opposite endpoint without jumping.
 - Reduced motion: fish and lighting snap to the selected state. No animation loops outside the viewport or when the page is hidden. Optional synthesized contact sound is off by default.
+
+## 02 — Specimen Counter
+The count changes immediately; each new individual enters via the open upper rim in a transparent transfer cup. Releasing an individual raises the cup above the rim; it does not pass through the glass wall. Fast reversals reuse the active specimen and redirect its trajectory. At rest, independent bounded swimming and fin strip deformation distinguish each fish; reduced motion renders exact count at fixed stations.

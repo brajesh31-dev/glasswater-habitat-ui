@@ -63,3 +63,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Coral Branch Check | `npm install @brajesh31-dev/glass-coral-branch-check` | `<glass-coral-branch-check>` |
 | Reef Crop | `npm install @brajesh31-dev/glass-reef-crop` | `<glass-reef-crop>` |
 | Urchin Shortcut | `npm install @brajesh31-dev/glass-urchin-shortcut` | `<glass-urchin-shortcut>` |
+| Glass Split Pane | `npm install @brajesh31-dev/glass-split-pane` | `<glass-split-pane>` |

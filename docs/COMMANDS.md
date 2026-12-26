@@ -31,3 +31,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Specimen Vial Order | `npm install @brajesh31-dev/glass-vial-order` | `<glass-vial-order>` |
 | Chromatic Jellyfish | `npm install @brajesh31-dev/glass-chromatic-jelly` | `<glass-chromatic-jelly>` |
 | Pearl Password | `npm install @brajesh31-dev/glass-password` | `<glass-password>` |
+| Sea Star Rating | `npm install @brajesh31-dev/glass-sea-star-rating` | `<glass-sea-star-rating>` |

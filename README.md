@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-39 of 63 planned controls. This number describes the source catalog, not release status.
+40 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -58,6 +58,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 37 | [Tidepool Scrubber](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-tide-scrubber) | Scrub a genuine local 12-second tidepool animation, play, pause or explicitly loop. An original shoreline scene is refracted by a moving transparent waterline, with exact timeline values and reduced-motion support. |
 | 38 | [Pearl Allocation](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-pearl-allocation) | Distribute twelve conserved pearls between two connected original glass basins. Tap either basin or drag the exact allocation slider; individually animated pearls roll through the open shared channel and settle in the chosen basin. Total never changes. |
 | 39 | [Message Bottle Export](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-bottle-export) | Lift a real corked message bottle through the open rim of an original glass basin as a genuine caller-supplied JSON export is initiated. The bottle rises with spring buoyancy and surface droplets; return reverses motion. No upload or network request. |
+| 40 | [Sponge Notes](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-sponge-notes) | Write a real bounded observation note. Its porous original marine barrel sponge darkens and absorbs the exact utilized capacity, with a moving meniscus and small droplets. Delete or drain to reverse; Undo restores the actual note. |
 
 ## Use
 

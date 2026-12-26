@@ -11,6 +11,7 @@
   },
   "exports": {
     "./glass-anemone-disclosure": "./controls/glass-anemone-disclosure.js",
+    "./glass-bottle-export": "./controls/glass-bottle-export.js",
     "./glass-bubble-filter": "./controls/glass-bubble-filter.js",
     "./glass-buoy-check": "./controls/glass-buoy-check.js",
     "./glass-chromatic-jelly": "./controls/glass-chromatic-jelly.js",

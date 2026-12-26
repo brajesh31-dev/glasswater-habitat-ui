@@ -18,6 +18,7 @@
     "./glass-conch-volume": "./controls/glass-conch-volume.js",
     "./glass-coral-choice": "./controls/glass-coral-choice.js",
     "./glass-date-register": "./controls/glass-date-register.js",
+    "./glass-daylight-cycle": "./controls/glass-daylight-cycle.js",
     "./glass-density-target": "./controls/glass-density-target.js",
     "./glass-feeding-action": "./controls/glass-feeding-action.js",
     "./glass-file-intake": "./controls/glass-file-intake.js",

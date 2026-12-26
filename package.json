@@ -27,6 +27,7 @@
     "./glass-specimen-finder": "./controls/glass-specimen-finder.js",
     "./glass-specimen-label": "./controls/glass-specimen-label.js",
     "./glass-tide-band": "./controls/glass-tide-band.js",
+    "./glass-vial-order": "./controls/glass-vial-order.js",
     "./glass-water-clock": "./controls/glass-water-clock.js"
   },
   "files": [

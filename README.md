@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-56 of 63 planned controls. This number describes the source catalog, not release status.
+57 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -75,6 +75,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 54 | [Glass Split Pane](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-split-pane) | Resize two genuine caller-slotted content panes with the original transparent divider, keyboard arrows or exact native number field. The pane widths and form value are real; the displaced light ripples while existing content stays intact. |
 | 55 | [Ammonite History](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-ammonite-history) | Record genuine bounded snapshots, undo, redo or scrub the actual history cursor. A pearly original ammonite spiral winds and unwinds with the exact record; new snapshots correctly invalidate a discarded redo branch. |
 | 56 | [Specimen Seal Dialog](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-specimen-seal) | Lift an original ceramic closure to open a genuine native confirmation dialog with focus containment and Escape cancellation. Confirm seats the lid and changes the actual form state; Undo reverses the seal. |
+| 57 | [Kelp Week](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-kelp-week) | Select actual recurring weekdays over seven original glass propagation sockets. Each kelp frond extends and gently sways with its native checkbox; genuine weekday/weekend presets and Clear update the exact selected day set. |
 
 ## Use
 

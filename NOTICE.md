@@ -15,3 +15,5 @@ Specimen Finder adds independent original generated observation-channel and ocel
 Habitat Tabs adds the independently generated connected three-bay aquascape and copperband butterflyfish WebPs, retained in source and embedded in the module.
 
 Buoy Check adds two original generated WebPs: clear glass specimen cube and hollow nacre sampling-float artwork, embedded byte-for-byte.
+
+Feeding Action includes independently generated feeding observation trough and yellow tang WebPs, stored in source and embedded as exact bytes.

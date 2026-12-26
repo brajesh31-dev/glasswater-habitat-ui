@@ -26,6 +26,7 @@
     "./glass-date-span": "./controls/glass-date-span.js",
     "./glass-daylight-cycle": "./controls/glass-daylight-cycle.js",
     "./glass-density-target": "./controls/glass-density-target.js",
+    "./glass-dive-chronograph": "./controls/glass-dive-chronograph.js",
     "./glass-feeding-action": "./controls/glass-feeding-action.js",
     "./glass-file-intake": "./controls/glass-file-intake.js",
     "./glass-fill-progress": "./controls/glass-fill-progress.js",

@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-30 of 63 planned controls. This number describes the source catalog, not release status.
+31 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -49,6 +49,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 28 | [Hermit Pagination](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-hermit-pagination) | Navigate five real content pages with accessible number and previous/next controls. An original hermit crab crosses its sandy aquarium, changing direction, walking its legs and disturbing sediment as the selected page changes. |
 | 29 | [Octopus Notice](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-octopus-notice) | Dismiss a real caller-supplied notice by touching the octopus aquarium or its close button. The original octopus withdraws into its own rock cave and comes back out on reopening; the notice becomes inaccessible immediately on dismissal. |
 | 30 | [Conch Volume](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-conch-volume) | Tap the original conch to play or pause a locally synthesized non-musical surf sound. Drag its moving wave rail to control real audio gain from silence to full volume; audio is off until explicitly enabled. |
+| 31 | [Daylight Cycle](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-daylight-cycle) | Scrub an actual 00:00–23:59 schedule or enter an exact time. The original aquarium dims into night, warms at dawn and dusk, and brightens through the day with moving underwater light and an independently swimming blue tang. |
 
 ## Use
 

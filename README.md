@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-21 of 63 planned controls. This number describes the source catalog, not release status.
+22 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -40,6 +40,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 19 | [Specimen Vial Order](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-vial-order) | Lift and tilt each glass vial along its rack; water sloshes with the drag, adjacent vials glide aside as a preview, and the exact order commits only on release. Keyboard movement and Undo remain available. |
 | 20 | [Chromatic Jellyfish](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-chromatic-jelly) | Choose a real hue for an original glass jellyfish aquarium. Continuous spectral mixing illuminates the independently moving moon jellyfish, whose bell pulses and oral arms lag behind the contraction; exact CSS color is submitted. |
 | 21 | [Pearl Password](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-password) | The pearl oyster is the actual visibility button: its hinged shell opens to reveal the pearl as the native password becomes visible; it closes and hides the field immediately on reversal. No storage or logging. |
+| 22 | [Sea Star Rating](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-sea-star-rating) | Choose one of five arms of an original ochre sea star to submit a real 0–5 rating. The chosen arms flex and color along their radial axes with small water ripples; reverse by choosing a lower arm or clear at the centre. |
 
 ## Use
 

@@ -11,18 +11,18 @@ export class GlassInkCopy extends HTMLElement{
  #internals=this.attachInternals();#value='';#pending=false;#ticket=0;#raf=0;#last=0;#phase=0;#impulse=0;#ctx;#fish=new Image();#motion;#observer;#visible=true;#ink=[];#audio;#sound=false;
  constructor(){super();const s=this.attachShadow({mode:'open'});s.innerHTML=`
  <style>
- :host{display:block;width:min(100%,440px);font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:#36554f}*{box-sizing:border-box}
- .outer{padding:9px 4px 5px}.head{display:flex;justify-content:space-between;margin:0 7px;gap:10px;color:#55726a;font:650 10px system-ui;letter-spacing:.13em;text-transform:uppercase}
+ :host{display:block;width:min(100%,440px);min-width:0;max-width:100%;font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:#36554f}*{box-sizing:border-box}
+ .outer{padding:9px 4px 5px;min-width:0}.head{display:flex;justify-content:space-between;margin:0 7px;gap:10px;color:#55726a;font:650 10px system-ui;letter-spacing:.13em;text-transform:uppercase}
  button.tank{position:relative;display:block;isolation:isolate;width:min(100%,402px);aspect-ratio:2.05;overflow:hidden;border:0;border-radius:14px;margin:4px auto 0;padding:0;cursor:pointer;background:radial-gradient(ellipse at 50% 58%,#e1eae1,transparent 70%)}
  .glass{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;user-select:none}
  .wet{position:absolute;left:9%;right:9%;top:36%;height:25%;overflow:hidden;border-radius:5%;pointer-events:none}
  canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
  .shine{position:absolute;inset:36% 9% 39%;background:linear-gradient(106deg,transparent 7%,#fff6 12%,transparent 17%,transparent 83%,#f6fff13b 86%,transparent 90%);mix-blend-mode:screen;pointer-events:none}
  .tank:focus-visible{outline:2px solid #49756f;outline-offset:3px}.tank:disabled{cursor:default;opacity:.75}
- .tray{display:flex;align-items:center;gap:7px;min-height:37px;margin:-18px 12px 0;border:1px solid #9eb5a9;border-radius:10px;background:linear-gradient(#fafcf8,#e4eee6);box-shadow:0 2px 5px #345b4816,inset 0 1px 1px #fff;padding:5px 6px 5px 10px}
+ .tray{display:flex;min-width:0;max-width:100%;align-items:center;gap:7px;min-height:37px;margin:-18px 12px 0;border:1px solid #9eb5a9;border-radius:10px;background:linear-gradient(#fafcf8,#e4eee6);box-shadow:0 2px 5px #345b4816,inset 0 1px 1px #fff;padding:5px 6px 5px 10px}
  .tray label{font:650 10px ui-monospace,monospace;letter-spacing:.04em;color:#567569;flex-shrink:0}
- textarea{border:0;resize:none;min-width:0;flex:1;height:25px;overflow:hidden;background:transparent;color:#36584c;font:650 13px/25px ui-monospace,monospace;padding:0;white-space:nowrap}textarea:focus-visible{outline:2px solid #49756f;outline-offset:2px}
- .copy{border:1px solid #9cad9e;background:linear-gradient(#f7fbf4,#cfded3);border-radius:7px;box-shadow:inset 0 1px 1px #fff;min-height:27px;padding:4px 9px;color:#355b4e;font:650 10px system-ui;cursor:pointer}
+ textarea{border:0;resize:none;min-width:0;width:0;flex:1 1 0;height:25px;overflow:hidden;background:transparent;color:#36584c;font:650 13px/25px ui-monospace,monospace;padding:0;white-space:nowrap}textarea:focus-visible{outline:2px solid #49756f;outline-offset:2px}
+ .copy{flex-shrink:0;white-space:nowrap;border:1px solid #9cad9e;background:linear-gradient(#f7fbf4,#cfded3);border-radius:7px;box-shadow:inset 0 1px 1px #fff;min-height:27px;padding:4px 9px;color:#355b4e;font:650 10px system-ui;cursor:pointer}
  .copy:focus-visible,.sound:focus-visible{outline:2px solid #49756f;outline-offset:3px}.copy:disabled{opacity:.65;cursor:default}
  output{display:block;text-align:center;font:620 10px ui-monospace,monospace;letter-spacing:.04em;color:#55776b;margin:8px 5px 0;min-height:15px}
  .sound{display:block;margin:7px 7px 0 auto;border:0;background:none;color:#748884;font:550 10px system-ui;cursor:pointer;text-decoration:underline;text-underline-offset:2px}

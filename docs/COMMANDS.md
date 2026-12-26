@@ -12,3 +12,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 |---|---|---|
 | Habitat Switch | `npm install @brajesh31-dev/glass-habitat-switch` | `<glass-habitat-switch>` |
 | Specimen Counter | `npm install @brajesh31-dev/glass-specimen-count` | `<glass-specimen-count>` |
+| Clarity Sweep | `npm install @brajesh31-dev/glass-clarity-sweep` | `<glass-clarity-sweep>` |

@@ -18,3 +18,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Buoy Check | `npm install @brajesh31-dev/glass-buoy-check` | `<glass-buoy-check>` |
 | Feeding Action | `npm install @brajesh31-dev/glass-feeding-action` | `<glass-feeding-action>` |
 | Glass Fill Progress | `npm install @brajesh31-dev/glass-fill-progress` | `<glass-fill-progress>` |
+| Tethered Hold Confirm | `npm install @brajesh31-dev/glass-hold-confirm` | `<glass-hold-confirm>` |

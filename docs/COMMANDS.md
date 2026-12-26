@@ -54,3 +54,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Reef School Picker | `npm install @brajesh31-dev/glass-reef-school` | `<glass-reef-school>` |
 | Shell Sort | `npm install @brajesh31-dev/glass-shell-sort` | `<glass-shell-sort>` |
 | Thermal Conversion | `npm install @brajesh31-dev/glass-thermal-conversion` | `<glass-thermal-conversion>` |
+| Moonpool Date Span | `npm install @brajesh31-dev/glass-date-span` | `<glass-date-span>` |

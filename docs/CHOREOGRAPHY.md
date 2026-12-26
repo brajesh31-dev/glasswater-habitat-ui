@@ -36,3 +36,6 @@ The vertical sample column is the actual native range, synchronized with an exac
 
 ## 11 — Circulation Valve
 Rotate the brass control around its actual center. A bounded 270-degree sweep maps to 0–100 percent; the native range preserves exact keyboard input, and the valve remains at its selected angle on release. Clear-pipe tracer velocity reflects the selected flow, stops at zero and pauses offscreen. It is a setpoint visualization, not a fabricated pump measurement.
+
+## 12 — Water Clock
+The upper reservoir drains and the lower reservoir fills in proportion to elapsed real time. Tap the glass neck to start, pause, or resume; no time advances while paused. Completion occurs once based on a monotonic deadline, not on frame count. Reset returns all water to the upper chamber. Reduced motion updates the remaining seconds discretely, and background timing still follows the actual deadline.

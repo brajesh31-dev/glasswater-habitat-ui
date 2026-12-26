@@ -24,3 +24,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Water Clock | `npm install @brajesh31-dev/glass-water-clock` | `<glass-water-clock>` |
 | Coral Specimen Choice | `npm install @brajesh31-dev/glass-coral-choice` | `<glass-coral-choice>` |
 | Tide Band | `npm install @brajesh31-dev/glass-tide-band` | `<glass-tide-band>` |
+| Etched Specimen Label | `npm install @brajesh31-dev/glass-specimen-label` | `<glass-specimen-label>` |

@@ -5,3 +5,5 @@ Original Glasswater Habitat code and design: MIT. Independently authored for thi
 Observation vessel and royal gramma source artwork: original generated assets for this project, created with the built-in image-generation tool, resized and encoded as loss-aware WebP. Source copies are in `assets/`; byte-identical embedded copies are in `controls/glass-habitat-switch.js`. The control has no external image or sound request. The optional short contact noise is synthesized locally, not a music track.
 
 Design research examined public examples of aquatic material and interactive motion from other creators. This project uses its own brand, individual artwork and implementation.
+
+Specimen Counter adds two independent original generated WebPs: the champagne-metal oblong counting vessel and blue-green chromis. Their copies are embedded byte-for-byte in the counter module.

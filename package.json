@@ -12,6 +12,7 @@
   "exports": {
     "./glass-clarity-sweep": "./controls/glass-clarity-sweep.js",
     "./glass-habitat-switch": "./controls/glass-habitat-switch.js",
+    "./glass-habitat-tabs": "./controls/glass-habitat-tabs.js",
     "./glass-specimen-count": "./controls/glass-specimen-count.js",
     "./glass-specimen-finder": "./controls/glass-specimen-finder.js"
   },

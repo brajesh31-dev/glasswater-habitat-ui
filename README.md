@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-57 of 63 planned controls. This number describes the source catalog, not release status.
+58 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -76,6 +76,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 55 | [Ammonite History](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-ammonite-history) | Record genuine bounded snapshots, undo, redo or scrub the actual history cursor. A pearly original ammonite spiral winds and unwinds with the exact record; new snapshots correctly invalidate a discarded redo branch. |
 | 56 | [Specimen Seal Dialog](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-specimen-seal) | Lift an original ceramic closure to open a genuine native confirmation dialog with focus containment and Escape cancellation. Confirm seats the lid and changes the actual form state; Undo reverses the seal. |
 | 57 | [Kelp Week](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-kelp-week) | Select actual recurring weekdays over seven original glass propagation sockets. Each kelp frond extends and gently sways with its native checkbox; genuine weekday/weekend presets and Clear update the exact selected day set. |
+| 58 | [Dive Chronograph](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-dive-chronograph) | An original silver dive chronograph tracks real monotonic elapsed time. Tap its glass to start, pause or resume; capture measured cumulative laps, then reset with a genuine backward mechanical sweep. The exact elapsed milliseconds and laps are submitted. |
 
 ## Use
 

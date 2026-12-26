@@ -39,3 +39,6 @@ Rotate the brass control around its actual center. A bounded 270-degree sweep ma
 
 ## 12 — Water Clock
 The upper reservoir drains and the lower reservoir fills in proportion to elapsed real time. Tap the glass neck to start, pause, or resume; no time advances while paused. Completion occurs once based on a monotonic deadline, not on frame count. Reset returns all water to the upper chamber. Reduced motion updates the remaining seconds discretely, and background timing still follows the actual deadline.
+
+## 13 — Coral Specimen Choice
+The real radio labels are three independent visual glass specimen capsules. Choosing one raises it from the common tray; its predecessor descends as a bronze carriage glides to the new station. A quick new choice redirects the same continuous motion. Exactly one radio stays checked, with native arrow-key navigation, reset, and reduced-motion endpoints.

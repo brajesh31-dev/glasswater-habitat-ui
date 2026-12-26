@@ -29,6 +29,7 @@
     "./glass-hermit-pagination": "./controls/glass-hermit-pagination.js",
     "./glass-hold-confirm": "./controls/glass-hold-confirm.js",
     "./glass-ink-copy": "./controls/glass-ink-copy.js",
+    "./glass-manta-heading": "./controls/glass-manta-heading.js",
     "./glass-ocean-lens": "./controls/glass-ocean-lens.js",
     "./glass-octopus-notice": "./controls/glass-octopus-notice.js",
     "./glass-optical-compare": "./controls/glass-optical-compare.js",

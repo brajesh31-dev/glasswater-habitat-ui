@@ -18,8 +18,8 @@ The kit is a living aquarium collection, not a generic control catalog wearing g
 | Sample Date Register | Dry metal drum body and simple roll | New submerged glass chambers, cylindrical text roll, motion-specific bubbles and exact calendar logic. |
 | Circulation Valve | Flow indicators change rate abruptly | Revised: continuous liquid inertia and dissipating pressure waves, with independently clipped tracers. |
 | Vial Order | Lift height and slide need stronger physical depth | Revised: velocity-dependent lift, tilt and slosh, preview reordering before commit, damped settle. Accessible DOM ordering remains exact. |
-| Water Clock | Static liquid edges | Displacement meniscus and actual transfer; pause freezes current water. |
-| Coral Choice | Capsule selection needs fluid response | Independent lift, fluid displacement, material lighting and settling. |
+| Water Clock | Static liquid edges | Revised: coupled menisci, neck droplets, lower impact ripples and reverse transfer on reset; exact pause. |
+| Coral Choice | Capsule selection needs fluid response | Revised: stronger capsule lift, independently rendered shrimp movement within each tank, contained meniscus displacement, bubbling and settling. |
 | File Intake | Dry paper metaphor | A sealed aquatic record carrier inserted in the glass dock, local File state and ejection remain real. |
 | Optical Comparison | Brass frame and static labels | Exact independently aligned scene comparison with physically motivated divider reflection; no fake sensor data. |
 | Density Target / Tide Band | Narrow or abrupt motion | Smooth physical float/guide stops and true exact values. |

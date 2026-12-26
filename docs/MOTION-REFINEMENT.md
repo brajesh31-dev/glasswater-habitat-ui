@@ -42,4 +42,6 @@ Hermit Pagination: hosted page state worked but crab layer was absent; a six-arg
 
 Reef Color Loupe: actual turquoise and violet pixel samples manually verified, plus exact image-pixel tests. Asynchronous first decode now announces the valid initial form value instead of leaving the demo readout blank.
 
+Tidepool Scrubber: hosted actual seek and playback/pause verified; aligned visible pearl thumb with native endpoint geometry and made the foam boundary broken and organically curved instead of a flat white stroke.
+
 New controls should be designed as aquatic mechanisms FIRST, with a clear functional storyboard before producing code. Evaluate one at a time against the above gate. Complete and release this kit before beginning the next reference set.

@@ -35,3 +35,6 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 ## Feeding Action
 
 `glass-feeding-action`: native button with actual busy state, integer count of completed local cycles as form value; caller may cancel the `action` event and manage `busy`, or use local finite cycle (duration 1800ms, configurable 500–10000ms). `complete` event supplies local completed count. Reset cancels pending work. No claim of external save/upload.
+
+## Glass Fill Progress
+`<glass-fill-progress value="35" name="progress"></glass-fill-progress>` exposes numeric `value` (0–100) and read-only `visualValue`. Set the property from actual measured progress. Add `demo` only to expose local ±20% controls; these dispatch standard input/change events. The native progress element and form submission preserve exact supplied values.

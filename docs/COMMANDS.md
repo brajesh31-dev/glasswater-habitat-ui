@@ -51,3 +51,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Message Bottle Export | `npm install @brajesh31-dev/glass-bottle-export` | `<glass-bottle-export>` |
 | Sponge Notes | `npm install @brajesh31-dev/glass-sponge-notes` | `<glass-sponge-notes>` |
 | Turtle Wayfinding | `npm install @brajesh31-dev/glass-turtle-wayfinding` | `<glass-turtle-wayfinding>` |
+| Reef School Picker | `npm install @brajesh31-dev/glass-reef-school` | `<glass-reef-school>` |

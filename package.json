@@ -43,6 +43,7 @@
     "./glass-sea-glass-tags": "./controls/glass-sea-glass-tags.js",
     "./glass-sea-star-rating": "./controls/glass-sea-star-rating.js",
     "./glass-seahorse-bookmark": "./controls/glass-seahorse-bookmark.js",
+    "./glass-shell-sort": "./controls/glass-shell-sort.js",
     "./glass-specimen-count": "./controls/glass-specimen-count.js",
     "./glass-specimen-finder": "./controls/glass-specimen-finder.js",
     "./glass-specimen-label": "./controls/glass-specimen-label.js",

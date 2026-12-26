@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-42 of 63 planned controls. This number describes the source catalog, not release status.
+43 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -61,6 +61,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 40 | [Sponge Notes](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-sponge-notes) | Write a real bounded observation note. Its porous original marine barrel sponge darkens and absorbs the exact utilized capacity, with a moving meniscus and small droplets. Delete or drain to reverse; Undo restores the actual note. |
 | 41 | [Turtle Wayfinding](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-turtle-wayfinding) | Navigate three genuine local-fragment destinations with browser Back and Forward. An independently rendered sea turtle turns and swims through one connected glass reef to the selected habitat; matching content and exact form value follow the actual route. |
 | 42 | [Reef School Picker](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-reef-school) | Select up to three out of four individually swimming original reef fish. The native checkbox hit areas follow the animals as they move into or out of the observation school; the selected set, limit, keyboard choices and Clear are genuine. |
+| 43 | [Shell Sort](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-shell-sort) | Sort four actual specimen records by name, length or collection date and reverse direction. Original shells lift, glide across the connected glass water tray and reseat into matching labelled rests. Equal keys preserve original order; exact sort and record IDs are submitted. |
 
 ## Use
 

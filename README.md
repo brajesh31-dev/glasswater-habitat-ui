@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-38 of 63 planned controls. This number describes the source catalog, not release status.
+39 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -57,6 +57,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 36 | [Nautilus Steps](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-nautilus-steps) | Unlock real workflow steps along the original nautilus shell’s chambers. Confirm each stage to illuminate and enable the next; revisiting and clearing an earlier stage invalidates downstream completion, keeping the form state exact. |
 | 37 | [Tidepool Scrubber](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-tide-scrubber) | Scrub a genuine local 12-second tidepool animation, play, pause or explicitly loop. An original shoreline scene is refracted by a moving transparent waterline, with exact timeline values and reduced-motion support. |
 | 38 | [Pearl Allocation](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-pearl-allocation) | Distribute twelve conserved pearls between two connected original glass basins. Tap either basin or drag the exact allocation slider; individually animated pearls roll through the open shared channel and settle in the chosen basin. Total never changes. |
+| 39 | [Message Bottle Export](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-bottle-export) | Lift a real corked message bottle through the open rim of an original glass basin as a genuine caller-supplied JSON export is initiated. The bottle rises with spring buoyancy and surface droplets; return reverses motion. No upload or network request. |
 
 ## Use
 

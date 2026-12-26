@@ -13,3 +13,5 @@ Clarity Sweep includes its own original generated wide reef viewing vessel WebP.
 Specimen Finder adds independent original generated observation-channel and ocellaris clownfish WebP assets. Both are retained in source and embedded byte-for-byte in the module.
 
 Habitat Tabs adds the independently generated connected three-bay aquascape and copperband butterflyfish WebPs, retained in source and embedded in the module.
+
+Buoy Check adds two original generated WebPs: clear glass specimen cube and hollow nacre sampling-float artwork, embedded byte-for-byte.

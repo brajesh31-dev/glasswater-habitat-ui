@@ -60,3 +60,138 @@ Three native date-part controls occupy submerged opalescent ceramic cylinders in
 
 ## 19 — Specimen Vial Order
 Lift an individual vial by dragging it: the glass vessel travels above the rack, leans with hand velocity, and its liquid surface responds oppositely. Neighbors glide aside as a provisional preview; exact order commits only at release, and cancellation restores the underlying order. The vial lands with a short damped settle. Arrow keys move the selected vial, explicit move controls provide an alternative, and Undo restores the previous arrangement.
+
+## 20 — Chromatic Jellyfish
+Choose a real hue for an original glass jellyfish aquarium. Continuous spectral mixing illuminates the independently moving moon jellyfish, whose bell pulses and oral arms lag behind the contraction; exact CSS color is submitted.
+
+## 21 — Pearl Password
+The pearl oyster is the actual visibility button: its hinged shell opens to reveal the pearl as the native password becomes visible; it closes and hides the field immediately on reversal. No storage or logging.
+
+## 22 — Sea Star Rating
+Choose one of five arms of an original ochre sea star to submit a real 0–5 rating. The chosen arms flex and color along their radial axes with small water ripples; reverse by choosing a lower arm or clear at the centre.
+
+## 23 — Seahorse Bookmark
+Touch the original aquatic habitat to save or remove a real bookmark state. A separate golden seahorse swims toward its holdfast, eases its curled tail around the branch, and releases back into the water when unchecked.
+
+## 24 — Anemone Disclosure
+Open a native details panel directly from the original sea anemone. Its translucent tentacles expand and sway as the content becomes visible, then retract from their current state when closed. Keyboard, Escape and reduced-motion supported.
+
+## 25 — Cuttlefish Copy
+Touch the cuttlefish tank or copy button to copy an actual reference string. Only confirmed Clipboard API success triggers an underwater dispersing ink plume and reverse jet motion; denied access selects the text for manual copying.
+
+## 26 — Specimen Bubble Filter
+Choose any combination of three native filter spheres. Each original shell, coral or seaweed specimen floats to the surface in a refractive bubble with buoyancy and small water ripples; deselection lowers independently and Clear reverses all.
+
+## 27 — Ocean Lens Zoom
+Turn the actual optical ring to magnify an original mandarin dragonet photograph from 1.0 to 3.0 times using a true image crop. The mechanical ring and glass image scale ease together, with interruption, reversal and exact keyboard values.
+
+## 28 — Hermit Pagination
+Navigate five real content pages with accessible number and previous/next controls. An original hermit crab crosses its sandy aquarium, changing direction, walking its legs and disturbing sediment as the selected page changes.
+
+## 29 — Octopus Notice
+Dismiss a real caller-supplied notice by touching the octopus aquarium or its close button. The original octopus withdraws into its own rock cave and comes back out on reopening; the notice becomes inaccessible immediately on dismissal.
+
+## 30 — Conch Volume
+Tap the original conch to play or pause a locally synthesized non-musical surf sound. Drag its moving wave rail to control real audio gain from silence to full volume; audio is off until explicitly enabled.
+
+## 31 — Daylight Cycle
+Scrub an actual 00:00–23:59 schedule or enter an exact time. The original aquarium dims into night, warms at dawn and dusk, and brightens through the day with moving underwater light and an independently swimming blue tang.
+
+## 32 — Puffer Strength Meter
+An original pufferfish inflates and retracts according to a local length-and-variety practice estimate as sample password text changes. The form only returns a 0–4 illustrative score; no password is logged, stored or submitted, and the estimate is not a security guarantee.
+
+## 33 — Manta Heading
+Rotate the original top-down manta ray in a circular observation pool to choose a genuine 0–359 degree heading. Its body turns along the shortest path, fins flex and a soft wake follows, with precise numeric and native keyboard input.
+
+## 34 — Reef Color Loupe
+Drag an actual optical loupe across an original underwater reef photograph. It magnifies the chosen texture and returns the exact image pixel color as CSS hex, with a movable glass lens, true sampling coordinates and keyboard control.
+
+## 35 — Sea Glass Tags
+Create up to six real custom tags as frosted sea-glass pebbles. Each original material specimen drops into the water when added and lifts out when removed; duplicate prevention, exact form JSON and reversible Undo retain state.
+
+## 36 — Nautilus Steps
+Unlock real workflow steps along the original nautilus shell’s chambers. Confirm each stage to illuminate and enable the next; revisiting and clearing an earlier stage invalidates downstream completion, keeping the form state exact.
+
+## 37 — Tidepool Scrubber
+Scrub a genuine local 12-second tidepool animation, play, pause or explicitly loop. An original shoreline scene is refracted by a moving transparent waterline, with exact timeline values and reduced-motion support.
+
+## 38 — Pearl Allocation
+Distribute twelve conserved pearls between two connected original glass basins. Tap either basin or drag the exact allocation slider; individually animated pearls roll through the open shared channel and settle in the chosen basin. Total never changes.
+
+## 39 — Message Bottle Export
+Lift a real corked message bottle through the open rim of an original glass basin as a genuine caller-supplied JSON export is initiated. The bottle rises with spring buoyancy and surface droplets; return reverses motion. No upload or network request.
+
+## 40 — Sponge Notes
+Write a real bounded observation note. Its porous original marine barrel sponge darkens and absorbs the exact utilized capacity, with a moving meniscus and small droplets. Delete or drain to reverse; Undo restores the actual note.
+
+## 41 — Turtle Wayfinding
+Navigate three genuine local-fragment destinations with browser Back and Forward. An independently rendered sea turtle turns and swims through one connected glass reef to the selected habitat; matching content and exact form value follow the actual route.
+
+## 42 — Reef School Picker
+Select up to three out of four individually swimming original reef fish. The native checkbox hit areas follow the animals as they move into or out of the observation school; the selected set, limit, keyboard choices and Clear are genuine.
+
+## 43 — Shell Sort
+Sort four actual specimen records by name, length or collection date and reverse direction. Original shells lift, glide across the connected glass water tray and reseat into matching labelled rests. Equal keys preserve original order; exact sort and record IDs are submitted.
+
+## 44 — Thermal Conversion
+Adjust an actual water temperature by dragging the original clear capillary or entering a number. Real Celsius/Fahrenheit conversion retains canonical Celsius when switching units; the fluid level and hue settle naturally in both directions.
+
+## 45 — Moonpool Date Span
+Choose two actual civil dates with native date fields and independently draggable floating markers in an original overhead moonpool. The highlighted water span follows the inclusive day count; bounds and ordering remain exact even across leap years.
+
+## 46 — Crab Tooltip
+Reveal a genuine accessible description through hover, focus or touch. An original porcelain crab emerges from its stone shelter and lifts the frosted annotation, then retreats when dismissed with Escape or pointer exit.
+
+## 47 — Octopus Format
+Three genuine native formatting toggles independently change the caller-supplied text preview and exact form marks. Three animated lower octopus arms flex into their corresponding keys; all marks may be combined and reversed.
+
+## 48 — Nudibranch Position
+Select a genuine bounded X/Y coordinate by dragging directly on the original observation dish, using the keyboard or editing native number fields. A lavender nudibranch turns, ripples its mantle and follows the target; a cancelled gesture restores the original coordinate.
+
+## 49 — Lanternfish Email
+Enter an actual native email field with syntax, pattern and optional required validation. A lanternfish swims into the visible channel and its photophores illuminate on valid syntax, reversing when input becomes invalid. No network or deliverability claim.
+
+## 50 — Sea Glass Contrast
+Choose two actual native foreground and background colors. Real sRGB luminance contrast and an exact text sample update immediately; two frosted original sea-glass discs change tint and exchange their physical seats when swapped.
+
+## 51 — Coral Branch Check
+Three native child checkboxes on an original branching soft coral and one genuinely indeterminate parent. Separate branches illuminate and retract with the exact selected set; the parent selects or clears all.
+
+## 52 — Reef Crop
+Drag the actual glass optical crop frame over an original reef photograph, choose size, aspect and exact position, or load a local image. The real selected pixel preview and PNG download follow the selection; no upload or network dependency.
+
+## 53 — Urchin Shortcut
+Record a real local keyboard chord only while the native button is armed. An original urchin extends independent radial spine sectors to respond to modifier keys; Escape and blur cancel, Clear resets, and the exact chord is submitted. No global registration.
+
+## 54 — Glass Split Pane
+Resize two genuine caller-slotted content panes with the original transparent divider, keyboard arrows or exact native number field. The pane widths and form value are real; the displaced light ripples while existing content stays intact.
+
+## 55 — Ammonite History
+Record genuine bounded snapshots, undo, redo or scrub the actual history cursor. A pearly original ammonite spiral winds and unwinds with the exact record; new snapshots correctly invalidate a discarded redo branch.
+
+## 56 — Specimen Seal Dialog
+Lift an original ceramic closure to open a genuine native confirmation dialog with focus containment and Escape cancellation. Confirm seats the lid and changes the actual form state; Undo reverses the seal.
+
+## 57 — Kelp Week
+Select actual recurring weekdays over seven original glass propagation sockets. Each kelp frond extends and gently sways with its native checkbox; genuine weekday/weekend presets and Clear update the exact selected day set.
+
+## 58 — Dive Chronograph
+An original silver dive chronograph tracks real monotonic elapsed time. Tap its glass to start, pause or resume; capture measured cumulative laps, then reset with a genuine backward mechanical sweep. The exact elapsed milliseconds and laps are submitted.
+
+## 59 — Reading Loupe
+Slide an original optical ring along the native range. Real caller-supplied sample text resizes from 75% to 200%, with accessible fine step controls and exact form value; the physical ring rolls with movement and returns on reset.
+
+## 60 — Pipefish Motion
+Three genuine radio choices set a local animation preference. An original pipefish changes swim speed, gradually comes to rest and resumes from the same phase; the device reduced-motion setting always overrides decorative movement.
+
+## 61 — Sample Retrieval
+An original pulley raises a marine sample only when a genuine caller-supplied asynchronous task runs and resolves. Cancel aborts its signal; a late result cannot overwrite cancellation. Failure lowers the vial and enables retry. The gallery uses a clearly labeled local example.
+
+## 62 — Tide Brush
+Drag a genuine rectangular selection across an original translucent specimen slide. Real caller-defined 2D points become glass beads; direct point taps and equivalent native checkboxes select the exact IDs, while cancelled gestures preserve the last committed selection.
+
+## 63 — Field Docket
+An original ceramic specimen tray and archival clasp make the final record-review action physical. Review the actual label and count, confirm that exact snapshot, then undo the local approval. Any edit invalidates the previous review and confirmation.
+
+## Reversal and rendering
+The component value is authoritative; a visual spring never fabricates form data. Canvas specimens flex in local bounded coordinates, while modal review, download, task settlement and clipboard behavior reflect actual native outcomes. Individual source art remains available separately as maintainable WebPs and is embedded in each relevant standalone module. Ambient movement stops when reduced motion is requested; visibility-aware loops suspend when out of view where applicable. Test direct gestures in opposite directions, keyboard actions, cancellation, and a second invocation before calling a component stable.

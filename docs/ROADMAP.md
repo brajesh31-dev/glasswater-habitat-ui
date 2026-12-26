@@ -1,3 +1,5 @@
 # Roadmap
 
-63 controls, one high-fidelity original aquatic family, independently usable. Start with Habitat Switch. Next: specimen population control, physical optical clarity control, searchable species label, water-based segment selection, tidal choice, busy action, measured progress and reversible confirmation. Extend across input, form, data, navigation and genuine file controls. Design unique interactions first; count only verified controls. Keep the stage and full demonstration aligned.
+The initial catalog contains all 63 planned independent controls. The release gate remains live deployment, six browser configurations, archive install verification, and actual GitHub Packages integrity verification.
+
+Future versions should prioritize issues found in real usage: preserve APIs and immutable versioned archives, verify native keyboard/touch behavior and visual reversal, add distinct useful controls rather than near-duplicates, and retain independent original artwork and no runtime dependencies. New themes belong in their own repositories.

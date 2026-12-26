@@ -2,9 +2,9 @@
 
 > Clear glass, living motion and tactile controls that really work.
 
-An original, independently branded library of 63 planned aquatic controls. Each component is a useful web control rather than an animation pasted on top of one. Artwork is embedded, and the component is a single JavaScript file. No framework, remote script, or runtime dependency.
+An original, independently branded library of 63 aquatic controls. Each component is a useful web control rather than an animation pasted on top of one. Artwork is embedded, and the component is a single JavaScript file. No framework, remote script, or runtime dependency.
 
-**[Opening gallery](https://brajesh31-dev.github.io/glasswater-habitat-ui/)** · [Install](docs/INSTALL.md) · [Choreography](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md)
+**[Live interactive gallery](https://brajesh31-dev.github.io/glasswater-habitat-ui/)** · [GitHub releases](https://github.com/brajesh31-dev/glasswater-habitat-ui/releases) · [Install](docs/INSTALL.md) · [Choreography](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md)
 
 ## Contents
 - [Catalog](#catalog)
@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-62 of 63 planned controls. This number describes the source catalog, not release status.
+63 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -81,6 +81,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 60 | [Pipefish Motion](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-pipefish-motion) | Three genuine radio choices set a local animation preference. An original pipefish changes swim speed, gradually comes to rest and resumes from the same phase; the device reduced-motion setting always overrides decorative movement. |
 | 61 | [Sample Retrieval](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-sample-retrieval) | An original pulley raises a marine sample only when a genuine caller-supplied asynchronous task runs and resolves. Cancel aborts its signal; a late result cannot overwrite cancellation. Failure lowers the vial and enables retry. The gallery uses a clearly labeled local example. |
 | 62 | [Tide Brush](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-tide-brush) | Drag a genuine rectangular selection across an original translucent specimen slide. Real caller-defined 2D points become glass beads; direct point taps and equivalent native checkboxes select the exact IDs, while cancelled gestures preserve the last committed selection. |
+| 63 | [Field Docket](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-field-docket) | An original ceramic specimen tray and archival clasp make the final record-review action physical. Review the actual label and count, confirm that exact snapshot, then undo the local approval. Any edit invalidates the previous review and confirmation. |
 
 ## Use
 

@@ -67,3 +67,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Ammonite History | `npm install @brajesh31-dev/glass-ammonite-history` | `<glass-ammonite-history>` |
 | Specimen Seal Dialog | `npm install @brajesh31-dev/glass-specimen-seal` | `<glass-specimen-seal>` |
 | Kelp Week | `npm install @brajesh31-dev/glass-kelp-week` | `<glass-kelp-week>` |
+| Dive Chronograph | `npm install @brajesh31-dev/glass-dive-chronograph` | `<glass-dive-chronograph>` |

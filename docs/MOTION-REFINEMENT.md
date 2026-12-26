@@ -21,7 +21,7 @@ The kit is a living aquarium collection, not a generic control catalog wearing g
 | Water Clock | Static liquid edges | Revised: coupled menisci, neck droplets, lower impact ripples and reverse transfer on reset; exact pause. |
 | Coral Choice | Capsule selection needs fluid response | Revised: stronger capsule lift, independently rendered shrimp movement within each tank, contained meniscus displacement, bubbling and settling. |
 | File Intake | Dry paper metaphor | Revised: separate sealed carrier enters an open-top aquarium, generates bounded water ripples and droplets, settles into a cradle; retains actual File state. |
-| Optical Comparison | Brass frame and static labels | Exact independently aligned scene comparison with physically motivated divider reflection; no fake sensor data. |
-| Density Target / Tide Band | Narrow or abrupt motion | Smooth physical float/guide stops and true exact values. |
+| Optical Comparison | Brass frame and static labels | Revised: exact aligned scene comparison, velocity-sensitive refractive seam sampling underlying images and settling on release. |
+| Density Target / Tide Band | Narrow or abrupt motion | Revised: damped float buoyancy, contained meniscus movement and bubbles; Tide Band bounded two-edge wave deformation with exact guide stops. |
 
 New controls should be designed as aquatic mechanisms FIRST, with a clear functional storyboard before producing code. Evaluate one at a time against the above gate. Complete and release this kit before beginning the next reference set.

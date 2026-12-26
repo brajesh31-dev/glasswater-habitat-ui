@@ -27,3 +27,6 @@ The activation position in the glass determines the local feed location. Food pa
 
 ## 08 — Glass Fill Progress
 The application supplies the measured value through a clamped property or attribute. The native progress element and numeric reading change immediately. A temporary stream and an elastic meniscus raise the actual liquid plane; decreasing the value drains it from the current visual position. At rest the level is exact and the stream disappears. The optional demonstration buttons are explicit local value adjustments, not fabricated work. Reduced motion and offscreen rendering snap exactly.
+
+## 09 — Tethered Hold Confirm
+The actual weighted porcelain seal is suspended on a brass guide. Holding the control physically docks the seal over 1.1 seconds. Early release, cancellation, focus loss or hidden page cancels before confirmation, and the seal returns to suspension. Completed confirmation displays its docked state and exposes Undo. An untimed review/confirm/cancel path is available for users unable to hold; reduced motion preserves exact states and duration without shifting the seal until confirmation.

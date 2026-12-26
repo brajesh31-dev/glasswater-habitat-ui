@@ -65,3 +65,6 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 
 ## Optical Comparison
 `<glass-optical-compare name="comparison" value="50"></glass-optical-compare>` exposes integer `value` (0–100) and Boolean `swapped`; form value is a JSON object with both values. The images are illustrative original aligned observations, not real experimental measurements. User drag, keyboard changes and Swap emit standard input/change.
+
+## Sample Date Register
+`<glass-date-register name="date" value="2026-12-26"></glass-date-register>` exposes an ISO date string between 1900 and 2100 inclusive. Invalid external assignments are ignored. Native part selectors clamp day on month/year changes; form reset restores initial date.

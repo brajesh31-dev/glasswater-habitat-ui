@@ -18,6 +18,7 @@
     "./glass-clarity-sweep": "./controls/glass-clarity-sweep.js",
     "./glass-color-loupe": "./controls/glass-color-loupe.js",
     "./glass-conch-volume": "./controls/glass-conch-volume.js",
+    "./glass-coral-branch-check": "./controls/glass-coral-branch-check.js",
     "./glass-coral-choice": "./controls/glass-coral-choice.js",
     "./glass-crab-tooltip": "./controls/glass-crab-tooltip.js",
     "./glass-date-register": "./controls/glass-date-register.js",

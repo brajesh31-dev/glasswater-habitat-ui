@@ -24,4 +24,6 @@ The kit is a living aquarium collection, not a generic control catalog wearing g
 | Optical Comparison | Brass frame and static labels | Revised: exact aligned scene comparison, velocity-sensitive refractive seam sampling underlying images and settling on release. |
 | Density Target / Tide Band | Narrow or abrupt motion | Revised: damped float buoyancy, contained meniscus movement and bubbles; Tide Band bounded two-edge wave deformation with exact guide stops. |
 
+| Clarity Sweep | Hosted visual inspection exposed a collapsed inline stage although keyboard tests succeeded | Fixed independent block layout; added positive glass and hit-area dimensions and forward/reverse mouse drag tests. |
+
 New controls should be designed as aquatic mechanisms FIRST, with a clear functional storyboard before producing code. Evaluate one at a time against the above gate. Complete and release this kit before beginning the next reference set.

@@ -27,3 +27,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Etched Specimen Label | `npm install @brajesh31-dev/glass-specimen-label` | `<glass-specimen-label>` |
 | Specimen File Intake | `npm install @brajesh31-dev/glass-file-intake` | `<glass-file-intake>` |
 | Optical Comparison | `npm install @brajesh31-dev/glass-optical-compare` | `<glass-optical-compare>` |
+| Sample Date Register | `npm install @brajesh31-dev/glass-date-register` | `<glass-date-register>` |

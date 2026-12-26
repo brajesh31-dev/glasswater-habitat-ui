@@ -13,6 +13,7 @@
     "./glass-buoy-check": "./controls/glass-buoy-check.js",
     "./glass-clarity-sweep": "./controls/glass-clarity-sweep.js",
     "./glass-coral-choice": "./controls/glass-coral-choice.js",
+    "./glass-date-register": "./controls/glass-date-register.js",
     "./glass-density-target": "./controls/glass-density-target.js",
     "./glass-feeding-action": "./controls/glass-feeding-action.js",
     "./glass-file-intake": "./controls/glass-file-intake.js",

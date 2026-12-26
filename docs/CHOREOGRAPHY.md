@@ -18,3 +18,6 @@ The etched search surface is integral to the elongated glass channel. Cursor pos
 
 ## 05 — Habitat Tabs
 Selection immediately updates the real panel and state. The butterflyfish rises into the open shared corridor, changes direction, swims horizontally above the low dividers and settles within the chosen bay. A selection during transit re-plans from the current position; no crossing closed glass walls. Reduced motion goes straight to the selected resting bay.
+
+## 06 — Buoy Check
+A hollow pearlescent float is tethered inside the glass cube. Checking releases tether length: buoyancy raises the float, tiny independently timed air bubbles rise, and the status lamp lights. Unchecking shortens the tether and returns the float to its moored state. The actual native state changes immediately and direction reverses smoothly even midway; reduced motion shows the precise endpoint.

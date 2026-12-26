@@ -49,3 +49,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Tidepool Scrubber | `npm install @brajesh31-dev/glass-tide-scrubber` | `<glass-tide-scrubber>` |
 | Pearl Allocation | `npm install @brajesh31-dev/glass-pearl-allocation` | `<glass-pearl-allocation>` |
 | Message Bottle Export | `npm install @brajesh31-dev/glass-bottle-export` | `<glass-bottle-export>` |
+| Sponge Notes | `npm install @brajesh31-dev/glass-sponge-notes` | `<glass-sponge-notes>` |

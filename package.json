@@ -15,6 +15,7 @@
     "./glass-buoy-check": "./controls/glass-buoy-check.js",
     "./glass-chromatic-jelly": "./controls/glass-chromatic-jelly.js",
     "./glass-clarity-sweep": "./controls/glass-clarity-sweep.js",
+    "./glass-color-loupe": "./controls/glass-color-loupe.js",
     "./glass-conch-volume": "./controls/glass-conch-volume.js",
     "./glass-coral-choice": "./controls/glass-coral-choice.js",
     "./glass-date-register": "./controls/glass-date-register.js",

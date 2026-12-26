@@ -39,6 +39,7 @@
     "./glass-password": "./controls/glass-password.js",
     "./glass-pearl-allocation": "./controls/glass-pearl-allocation.js",
     "./glass-puffer-strength": "./controls/glass-puffer-strength.js",
+    "./glass-reef-school": "./controls/glass-reef-school.js",
     "./glass-sea-glass-tags": "./controls/glass-sea-glass-tags.js",
     "./glass-sea-star-rating": "./controls/glass-sea-star-rating.js",
     "./glass-seahorse-bookmark": "./controls/glass-seahorse-bookmark.js",

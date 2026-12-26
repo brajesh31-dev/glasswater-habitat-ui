@@ -1,4 +1,5 @@
 export const TARGET=63;
 export const ITEMS=[
-{"slug":"glass-habitat-switch","tag":"glass-habitat-switch","title":"Habitat Switch","kind":"Toggle","description":"A real lighting switch. The violet-and-gold specimen swims to its actual state, with independently rendered glass, reflections, and fin movement."}
+{"slug":"glass-habitat-switch","tag":"glass-habitat-switch","title":"Habitat Switch","kind":"Toggle","description":"A real lighting switch. The violet-and-gold specimen swims to its actual state, with independently rendered glass, reflections, and fin movement."},
+{"slug": "glass-specimen-count", "tag": "glass-specimen-count", "title": "Specimen Counter", "kind": "Stepper", "description": "A real 0–6 quantity counts live blue-green chromis. The transfer capsule enters and leaves over the rim; quiet idle swimming keeps every specimen in the tank."}
 ];

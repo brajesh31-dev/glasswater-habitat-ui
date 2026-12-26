@@ -74,3 +74,5 @@ const loupe=(await readFile("controls/glass-reading-loupe.js","utf8")).match(/co
 const pipefish=await readFile("controls/glass-pipefish-motion.js","utf8");for(const [name,file] of [["TANK","pipefish-motion-vessel.webp"],["FISH","banded-pipefish-motion.webp"]]){const m=pipefish.match(new RegExp("const "+name+"='data:image/webp;base64,([^']+)'"));assert.ok(m);assert.deepEqual(Buffer.from(m[1],"base64"),await readFile("assets/"+file))}
 
 const retrieval=await readFile("controls/glass-sample-retrieval.js","utf8");for(const [name,file] of [["WELL","sample-retrieval-well.webp"],["VIAL","suspended-sample-vial.webp"]]){const m=retrieval.match(new RegExp("const "+name+"='data:image/webp;base64,([^']+)'"));assert.ok(m);assert.deepEqual(Buffer.from(m[1],"base64"),await readFile("assets/"+file))}
+
+const brush=(await readFile("controls/glass-tide-brush.js","utf8")).match(/const PLATE='data:image\/webp;base64,([^']+)'/);assert.ok(brush);assert.deepEqual(Buffer.from(brush[1],"base64"),await readFile("assets/tide-brush-slide.webp"));

@@ -34,6 +34,6 @@ Pearl Password: direct hinge opening and closing tested with synthetic text; dem
 
 Anemone Disclosure: hosted direct click and reverse verified; reserved summary height and native content-height transition keep the moving specimen stable while the panel changes.
 
-Cuttlefish Copy: hosted clipboard success verified from the native button; increased plume scale and decay time, tightened the physical reference rail gap, retained failure fallback.
+Cuttlefish Copy: hosted clipboard success verified from the native button; increased plume scale and decay time, tightened the physical reference rail gap, retained failure fallback. Narrow-width CI then found a 320px overflow; explicit grid and flex min-width constraints preserve the hit targets and actual text while preventing intrinsic textarea expansion.
 
 New controls should be designed as aquatic mechanisms FIRST, with a clear functional storyboard before producing code. Evaluate one at a time against the above gate. Complete and release this kit before beginning the next reference set.

@@ -11,3 +11,5 @@ Specimen Counter adds two independent original generated WebPs: the champagne-me
 Clarity Sweep includes its own original generated wide reef viewing vessel WebP. Its code-native algae texture is deterministically drawn locally, and its cleaner material is original CSS.
 
 Specimen Finder adds independent original generated observation-channel and ocellaris clownfish WebP assets. Both are retained in source and embedded byte-for-byte in the module.
+
+Habitat Tabs adds the independently generated connected three-bay aquascape and copperband butterflyfish WebPs, retained in source and embedded in the module.

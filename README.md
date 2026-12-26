@@ -1,2 +1,52 @@
-# glasswater-habitat-ui
-Original glass aquarium UI controls with tactile water, light and marine-life interactions; single-file, zero dependencies.
+# Glasswater Habitat UI
+
+> Clear glass, living motion and tactile controls that really work.
+
+An original, independently branded library of 63 planned aquatic controls. Each component is a useful web control rather than an animation pasted on top of one. Artwork is embedded, and the component is a single JavaScript file. No framework, remote script, or runtime dependency.
+
+**[Opening gallery](https://brajesh31-dev.github.io/glasswater-habitat-ui/)** · [Install](docs/INSTALL.md) · [Choreography](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md)
+
+## Contents
+- [Catalog](#catalog)
+- [Use](#use)
+- [Design rules](#design-rules)
+- [Verification](#verification)
+- [Development](#development)
+- [License](#license)
+
+## Catalog
+1 of 63 planned controls. This number describes the source catalog, not release status.
+
+| No. | Control | Function |
+|---:|---|---|
+| 1 | [Habitat Switch](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-habitat-switch) | A real lighting switch. The violet-and-gold specimen swims to its actual state, with independently rendered glass, reflections, and fin movement. |
+
+## Use
+
+Download a standalone module from the gallery or use the planned individual installation command:
+
+```html
+<script type="module" src="./glass-habitat-switch.js"></script>
+<form>
+  <glass-habitat-switch name="lighting"></glass-habitat-switch>
+</form>
+```
+
+Set and read the native-equivalent property `checked`. Listen to the composed `change` event. Form submission, keyboard support and reset are implemented. Sound is opt-in and local.
+
+## Design rules
+
+The object must perform the control's actual job. Use original material photography or renders, separate art layers, spatially plausible motion, stateful interruption/reversal, reduced motion, and legible styling at rest. No decorative image standing in for a real control. A specimen stays inside its glass habitat. The value is the source of truth.
+
+See [the design specification](docs/DESIGN-SPEC.md) and [motion choreography](docs/CHOREOGRAPHY.md).
+
+## Verification
+Source syntax, asset integrity, offline installation and browser tests cover all independent modules. Browser CI checks 930, 390 and 320-pixel viewports in ordinary and reduced-motion settings. The gallery is deployed using GitHub Actions. No registry publication is claimed before the release workflow verifies it.
+
+## Development
+
+Run `npm run check`, install the test tooling, and run `npm test`. Archive candidates can be generated offline with `node scripts/pack-local.mjs /tmp/glasswater-archives` and independently installed using `node scripts/verify-install.mjs /tmp/glasswater-archives`.
+
+## License
+
+MIT for original code and original project artwork; see [NOTICE](NOTICE.md) for provenance.

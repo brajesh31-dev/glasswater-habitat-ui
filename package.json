@@ -10,6 +10,7 @@
     "url": "git+https://github.com/brajesh31-dev/glasswater-habitat-ui.git"
   },
   "exports": {
+    "./glass-ammonite-history": "./controls/glass-ammonite-history.js",
     "./glass-anemone-disclosure": "./controls/glass-anemone-disclosure.js",
     "./glass-bottle-export": "./controls/glass-bottle-export.js",
     "./glass-bubble-filter": "./controls/glass-bubble-filter.js",

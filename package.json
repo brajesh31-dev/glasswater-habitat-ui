@@ -36,6 +36,7 @@
     "./glass-optical-compare": "./controls/glass-optical-compare.js",
     "./glass-password": "./controls/glass-password.js",
     "./glass-puffer-strength": "./controls/glass-puffer-strength.js",
+    "./glass-sea-glass-tags": "./controls/glass-sea-glass-tags.js",
     "./glass-sea-star-rating": "./controls/glass-sea-star-rating.js",
     "./glass-seahorse-bookmark": "./controls/glass-seahorse-bookmark.js",
     "./glass-specimen-count": "./controls/glass-specimen-count.js",

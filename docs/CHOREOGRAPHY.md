@@ -54,3 +54,6 @@ The brass slot is the real file chooser and drop target. Valid selection lowers 
 
 ## 17 — Optical Comparison
 Two aligned original illustrative observation images are actual separate layers. The glass blade moves along the exact native range, with a brass grip and restrained reflection. Dragging reveals one image without scaling it; swapping reverses the source mapping without changing the split. Both extremes preserve full images, keyboard steps preserve exact percentages.
+
+## 18 — Sample Date Register
+Three native date-part controls occupy their own frosted cylindrical drums. Selecting a part rolls its actual value into the viewing window, showing the adjacent values quietly. Day is constrained to the exact Gregorian month/year; changing from a leap-year February 29 to a non-leap year settles at February 28. Rapid adjustments cancel each prior roll.

@@ -42,3 +42,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Conch Volume | `npm install @brajesh31-dev/glass-conch-volume` | `<glass-conch-volume>` |
 | Daylight Cycle | `npm install @brajesh31-dev/glass-daylight-cycle` | `<glass-daylight-cycle>` |
 | Puffer Strength Meter | `npm install @brajesh31-dev/glass-puffer-strength` | `<glass-puffer-strength>` |
+| Manta Heading | `npm install @brajesh31-dev/glass-manta-heading` | `<glass-manta-heading>` |

@@ -1,0 +1,27 @@
+# Aquatic design refinement — 26 December
+
+The kit is a living aquarium collection, not a generic control catalog wearing glass decoration. Only independently created art, design and implementation are used. Established interaction patterns should be developed to the reference set’s motion and material quality, without copying its assets or source.
+
+## Gate for each control
+- At rest: a legible functional object, natural glass depth and visible water boundary.
+- Input: directly manipulates the object or changes a true native value.
+- Anticipation: short physical compression, turn or water displacement.
+- Transition: bounded, motivated motion and independent art layers; no layer passes through a closed wall.
+- Settle: exact final values, no indefinite fake process.
+- Reversal: retarget from current state, not a restart or a visual snap; reduced motion is exact.
+- Validate actual hosted desktop/mobile gestures, keyboard, reduced motion, forms, cancellation and reset. No count increases during a revision.
+
+## Revision pass
+| Control | Weakness to improve | Revision |
+|---|---|---|
+| Etched Specimen Label | Dry plate and a simple wipe | New marine observation channel, separate original crawling nerite, physical moisture clearing and reversible target. |
+| Sample Date Register | Dry metal drum body and simple roll | New submerged glass chambers, cylindrical text roll, motion-specific bubbles and exact calendar logic. |
+| Circulation Valve | Flow indicators change rate abruptly | Continuous liquid inertia and pressure response, separate glass and tracer layers. |
+| Vial Order | Lift height and slide need stronger physical depth | Lift, tilt, reorder and settle with water motion; preserve accessible DOM ordering. |
+| Water Clock | Static liquid edges | Displacement meniscus and actual transfer; pause freezes current water. |
+| Coral Choice | Capsule selection needs fluid response | Independent lift, fluid displacement, material lighting and settling. |
+| File Intake | Dry paper metaphor | A sealed aquatic record carrier inserted in the glass dock, local File state and ejection remain real. |
+| Optical Comparison | Brass frame and static labels | Exact independently aligned scene comparison with physically motivated divider reflection; no fake sensor data. |
+| Density Target / Tide Band | Narrow or abrupt motion | Smooth physical float/guide stops and true exact values. |
+
+New controls should be designed as aquatic mechanisms FIRST, with a clear functional storyboard before producing code. Evaluate one at a time against the above gate. Complete and release this kit before beginning the next reference set.

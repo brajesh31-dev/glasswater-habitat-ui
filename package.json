@@ -15,6 +15,7 @@
     "./glass-coral-choice": "./controls/glass-coral-choice.js",
     "./glass-density-target": "./controls/glass-density-target.js",
     "./glass-feeding-action": "./controls/glass-feeding-action.js",
+    "./glass-file-intake": "./controls/glass-file-intake.js",
     "./glass-fill-progress": "./controls/glass-fill-progress.js",
     "./glass-flow-valve": "./controls/glass-flow-valve.js",
     "./glass-habitat-switch": "./controls/glass-habitat-switch.js",

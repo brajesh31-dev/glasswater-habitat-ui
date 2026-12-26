@@ -40,3 +40,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Hermit Pagination | `npm install @brajesh31-dev/glass-hermit-pagination` | `<glass-hermit-pagination>` |
 | Octopus Notice | `npm install @brajesh31-dev/glass-octopus-notice` | `<glass-octopus-notice>` |
 | Conch Volume | `npm install @brajesh31-dev/glass-conch-volume` | `<glass-conch-volume>` |
+| Daylight Cycle | `npm install @brajesh31-dev/glass-daylight-cycle` | `<glass-daylight-cycle>` |

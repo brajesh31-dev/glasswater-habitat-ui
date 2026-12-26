@@ -45,6 +45,7 @@
     "./glass-specimen-count": "./controls/glass-specimen-count.js",
     "./glass-specimen-finder": "./controls/glass-specimen-finder.js",
     "./glass-specimen-label": "./controls/glass-specimen-label.js",
+    "./glass-sponge-notes": "./controls/glass-sponge-notes.js",
     "./glass-tide-band": "./controls/glass-tide-band.js",
     "./glass-tide-scrubber": "./controls/glass-tide-scrubber.js",
     "./glass-vial-order": "./controls/glass-vial-order.js",

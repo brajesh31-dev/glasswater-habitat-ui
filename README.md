@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-13 of 63 planned controls. This number describes the source catalog, not release status.
+14 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -32,6 +32,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 11 | [Circulation Valve](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-flow-valve) | Rotate the actual brass valve to select 0–100% circulation. Clear-pipe flow visualization responds continuously, pauses when closed, and reverses with the dial; exact keyboard values are supported. |
 | 12 | [Water Clock](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-water-clock) | A real 1–3600 second countdown. Tap its centre collar to start, pause or resume; water transfers between matched glass chambers and remaining time is preserved on pause. |
 | 13 | [Coral Specimen Choice](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-coral-choice) | Three individually pictured original specimen capsules act as native radio buttons. The selected specimen lifts out of its tray and a brass carriage repositions underneath it; changing choice reverses the lift. |
+| 14 | [Tide Band](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-tide-band) | Two independently adjustable brass limit stops delimit a real selected range inside the original glass gauge. Constrained native sliders preserve a minimum five-point gap and exact lower/upper values. |
 
 ## Use
 

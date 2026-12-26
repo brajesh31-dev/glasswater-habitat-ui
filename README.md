@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-5 of 63 planned controls. This number describes the source catalog, not release status.
+6 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -24,6 +24,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 3 | [Clarity Sweep](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-clarity-sweep) | The direct magnetic cleaner is the slider thumb: precisely reveal the clean front glass behind it, with organic film returning on reversal. |
 | 4 | [Specimen Finder](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-specimen-finder) | A native search field integrated into a clear observation channel, live local results, and an independently swimming clownfish that follows the caret. |
 | 5 | [Habitat Tabs](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-habitat-tabs) | Real tab panels with one independently animated butterflyfish. It rises through an open shared water corridor, swims to the selected habitat, and settles. |
+| 6 | [Buoy Check](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-buoy-check) | Release a hollow nacre sampling float to check the box; a tether lowers it again on unchecked. Original clear glass cube and float artwork. |
 
 ## Use
 

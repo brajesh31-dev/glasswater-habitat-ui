@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-35 of 63 planned controls. This number describes the source catalog, not release status.
+36 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -54,6 +54,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 33 | [Manta Heading](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-manta-heading) | Rotate the original top-down manta ray in a circular observation pool to choose a genuine 0–359 degree heading. Its body turns along the shortest path, fins flex and a soft wake follows, with precise numeric and native keyboard input. |
 | 34 | [Reef Color Loupe](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-color-loupe) | Drag an actual optical loupe across an original underwater reef photograph. It magnifies the chosen texture and returns the exact image pixel color as CSS hex, with a movable glass lens, true sampling coordinates and keyboard control. |
 | 35 | [Sea Glass Tags](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-sea-glass-tags) | Create up to six real custom tags as frosted sea-glass pebbles. Each original material specimen drops into the water when added and lifts out when removed; duplicate prevention, exact form JSON and reversible Undo retain state. |
+| 36 | [Nautilus Steps](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-nautilus-steps) | Unlock real workflow steps along the original nautilus shell’s chambers. Confirm each stage to illuminate and enable the next; revisiting and clearing an earlier stage invalidates downstream completion, keeping the form state exact. |
 
 ## Use
 

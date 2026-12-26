@@ -13,7 +13,7 @@ export class GlassAnemoneDisclosure extends HTMLElement{
  constructor(){super();const s=this.attachShadow({mode:'open'});s.innerHTML=`
  <style>
  :host{display:block;width:min(100%,410px);font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:#37574f}*{box-sizing:border-box}
- .outer{padding:9px 4px 5px}.heading{display:flex;justify-content:space-between;margin:0 6px 7px;gap:9px;color:#55736a;font:650 10px system-ui;text-transform:uppercase;letter-spacing:.13em}
+ .outer{padding:9px 4px 5px;min-height:232px}.heading{display:flex;justify-content:space-between;margin:0 6px 7px;gap:9px;color:#55736a;font:650 10px system-ui;text-transform:uppercase;letter-spacing:.13em}
  details{border:1px solid #a7bcb1;border-radius:17px;background:linear-gradient(#f8fbf6,#edf4ed);box-shadow:inset 0 1px 3px #fff,0 4px 8px #355b4e10;overflow:hidden}
  summary{list-style:none;position:relative;cursor:pointer;display:flex;align-items:center;min-height:100px;gap:9px;padding:9px 13px;outline-offset:-4px;border-radius:15px}
  summary::-webkit-details-marker{display:none}summary:focus-visible{outline:2px solid #49756f}summary:hover{background:#d9ebe238}
@@ -23,6 +23,7 @@ export class GlassAnemoneDisclosure extends HTMLElement{
  .pill{position:absolute;right:14px;bottom:10px;font:650 9px ui-monospace,monospace;letter-spacing:.03em;color:#7e9285}
  details[open] .pill{color:#997087}
  .panel{padding:13px 14px 14px;border-top:1px solid #bbcfc0;background:#f9fbf5;color:#45635b;font:500 12px/1.55 system-ui}
+ @supports (interpolate-size:allow-keywords){details{interpolate-size:allow-keywords}details::details-content{block-size:0;overflow:clip;transition:block-size .32s cubic-bezier(.2,.75,.25,1),content-visibility .32s allow-discrete}details[open]::details-content{block-size:auto}}
  .panel p{margin:0}.panel strong{color:#35554b}.panel a{color:#355f55}
  .formNote{display:block;margin:6px 7px 0 auto;text-align:right;color:#6b8279;font:550 10px system-ui}
  .sound{display:block;margin:7px 7px 0 auto;border:0;background:none;color:#748884;font:550 10px system-ui;cursor:pointer;text-decoration:underline;text-underline-offset:2px}.sound:focus-visible{outline:2px solid #49756f;outline-offset:3px}

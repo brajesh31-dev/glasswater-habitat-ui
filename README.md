@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-44 of 63 planned controls. This number describes the source catalog, not release status.
+45 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -63,6 +63,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 42 | [Reef School Picker](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-reef-school) | Select up to three out of four individually swimming original reef fish. The native checkbox hit areas follow the animals as they move into or out of the observation school; the selected set, limit, keyboard choices and Clear are genuine. |
 | 43 | [Shell Sort](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-shell-sort) | Sort four actual specimen records by name, length or collection date and reverse direction. Original shells lift, glide across the connected glass water tray and reseat into matching labelled rests. Equal keys preserve original order; exact sort and record IDs are submitted. |
 | 44 | [Thermal Conversion](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-thermal-conversion) | Adjust an actual water temperature by dragging the original clear capillary or entering a number. Real Celsius/Fahrenheit conversion retains canonical Celsius when switching units; the fluid level and hue settle naturally in both directions. |
+| 45 | [Moonpool Date Span](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-date-span) | Choose two actual civil dates with native date fields and independently draggable floating markers in an original overhead moonpool. The highlighted water span follows the inclusive day count; bounds and ordering remain exact even across leap years. |
 
 ## Use
 

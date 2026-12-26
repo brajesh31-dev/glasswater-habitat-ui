@@ -38,4 +38,6 @@ Cuttlefish Copy: hosted clipboard success verified from the native button; incre
 
 Ocean Lens Zoom: exact hosted 1–3× crop and reverse verified, corrected the radial mask to expose the authored grip texture and constrained rotated lens-marker geometry to eliminate narrow reduced-motion overflow.
 
+Hermit Pagination: hosted page state worked but crab layer was absent; a six-argument canvas ellipse caused a runtime error. Corrected the complete ellipse signature and added a nonempty visible-specimen pixel assertion.
+
 New controls should be designed as aquatic mechanisms FIRST, with a clear functional storyboard before producing code. Evaluate one at a time against the above gate. Complete and release this kit before beginning the next reference set.

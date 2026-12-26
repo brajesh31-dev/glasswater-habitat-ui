@@ -10,6 +10,7 @@
     "url": "git+https://github.com/brajesh31-dev/glasswater-habitat-ui.git"
   },
   "exports": {
+    "./glass-buoy-check": "./controls/glass-buoy-check.js",
     "./glass-clarity-sweep": "./controls/glass-clarity-sweep.js",
     "./glass-habitat-switch": "./controls/glass-habitat-switch.js",
     "./glass-habitat-tabs": "./controls/glass-habitat-tabs.js",

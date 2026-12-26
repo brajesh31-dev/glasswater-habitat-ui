@@ -19,3 +19,7 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 ## Clarity Sweep
 
 `glass-clarity-sweep`: integer 0–100 percentage clear, default 40. `dirtyPercentage` complements value to 100. Native range, input/change, actual form state and reset, optional contact sound.
+
+## Specimen Finder
+
+`glass-specimen-finder`: query string up to 80 characters; configurable items array of up to 30 strings; `results` getter returns exact case-insensitive substring matches. Enter fires a composed search CustomEvent with query and matching labels; no network. Native search input and actual form value.

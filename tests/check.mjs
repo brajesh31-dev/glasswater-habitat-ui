@@ -68,3 +68,5 @@ const fiftyseventh=await readFile('controls/glass-kelp-week.js','utf8');for(cons
 console.log(ITEMS.length+' one-file components validated, embedded WebP assets byte-matched, no runtime imports or external URLs.');
 
 const chrono=(await readFile("controls/glass-dive-chronograph.js","utf8")).match(/const DIAL='data:image\/webp;base64,([^']+)'/);assert.ok(chrono);assert.deepEqual(Buffer.from(chrono[1],"base64"),await readFile("assets/dive-chronograph-dial.webp"));
+
+const loupe=(await readFile("controls/glass-reading-loupe.js","utf8")).match(/const LOUPE='data:image\/webp;base64,([^']+)'/);assert.ok(loupe);assert.deepEqual(Buffer.from(loupe[1],"base64"),await readFile("assets/reading-loupe-glass.webp"));

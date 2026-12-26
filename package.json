@@ -35,6 +35,7 @@
     "./glass-hermit-pagination": "./controls/glass-hermit-pagination.js",
     "./glass-hold-confirm": "./controls/glass-hold-confirm.js",
     "./glass-ink-copy": "./controls/glass-ink-copy.js",
+    "./glass-kelp-week": "./controls/glass-kelp-week.js",
     "./glass-lanternfish-email": "./controls/glass-lanternfish-email.js",
     "./glass-manta-heading": "./controls/glass-manta-heading.js",
     "./glass-nautilus-steps": "./controls/glass-nautilus-steps.js",

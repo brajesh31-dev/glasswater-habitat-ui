@@ -62,3 +62,6 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 
 ## Specimen File Intake
 `<glass-file-intake name="record"></glass-file-intake>` exposes read-only `file` and `value` (a File or null), `selectFile(file)`, and `clear()`. Accepts one CSV, JSON, TXT, PDF, PNG, JPEG or WebP file up to 8 MiB. Extension and size are validated, not file content; no upload or execution takes place. The form value is the actual File or empty string.
+
+## Optical Comparison
+`<glass-optical-compare name="comparison" value="50"></glass-optical-compare>` exposes integer `value` (0–100) and Boolean `swapped`; form value is a JSON object with both values. The images are illustrative original aligned observations, not real experimental measurements. User drag, keyboard changes and Swap emit standard input/change.

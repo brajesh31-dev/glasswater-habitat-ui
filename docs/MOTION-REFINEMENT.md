@@ -30,4 +30,6 @@ The kit is a living aquarium collection, not a generic control catalog wearing g
 
 Chromatic Jellyfish: hosted spectrum moved both directions with exact hex form values. Refined the visible rectangle edge, increased specimen scale, connected the illumination rail to the base and made the water response more pronounced before moving on.
 
+Pearl Password: direct hinge opening and closing tested with synthetic text; demo readout remained redacted. Sea Star Rating: direct arm hit, reversal 3→1 and centre 0 verified in live gallery; numeric target labels aligned with actual arm-tip hit areas.
+
 New controls should be designed as aquatic mechanisms FIRST, with a clear functional storyboard before producing code. Evaluate one at a time against the above gate. Complete and release this kit before beginning the next reference set.

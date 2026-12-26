@@ -53,3 +53,6 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 
 ## Coral Specimen Choice
 `<glass-coral-choice name="specimen" value="branch"></glass-coral-choice>` accepts `branch`, `fan`, or `brain`. The native radio group handles arrows and selection. User changes emit composed input/change; form reset restores the configured initial choice.
+
+## Tide Band
+`<glass-tide-band name="band" lower="25" upper="75"></glass-tide-band>` exposes numeric `lower`, `upper` and pair `value` (serialized as a JSON array in forms). Bounds are clamped to 0–100 and maintain a minimum five-point gap. Pair assignments sort reversed input; each individual limit constrains against the other.

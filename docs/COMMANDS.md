@@ -72,3 +72,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Pipefish Motion | `npm install @brajesh31-dev/glass-pipefish-motion` | `<glass-pipefish-motion>` |
 | Sample Retrieval | `npm install @brajesh31-dev/glass-sample-retrieval` | `<glass-sample-retrieval>` |
 | Tide Brush | `npm install @brajesh31-dev/glass-tide-brush` | `<glass-tide-brush>` |
+| Field Docket | `npm install @brajesh31-dev/glass-field-docket` | `<glass-field-docket>` |

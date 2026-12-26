@@ -16,3 +16,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Specimen Finder | `npm install @brajesh31-dev/glass-specimen-finder` | `<glass-specimen-finder>` |
 | Habitat Tabs | `npm install @brajesh31-dev/glass-habitat-tabs` | `<glass-habitat-tabs>` |
 | Buoy Check | `npm install @brajesh31-dev/glass-buoy-check` | `<glass-buoy-check>` |
+| Feeding Action | `npm install @brajesh31-dev/glass-feeding-action` | `<glass-feeding-action>` |

@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-11 of 63 planned controls. This number describes the source catalog, not release status.
+12 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -30,6 +30,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 9 | [Tethered Hold Confirm](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-hold-confirm) | The brass-and-porcelain seal moves down its guide shaft only while held. Release early to cancel; dock to confirm. Accessible untimed review and reversible Undo are included. |
 | 10 | [Density Target](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-density-target) | Set a precise relative-density target using the glass sample column or exact decimal input. The independently drawn hydrometer floats higher as the nominal density increases; this is a setpoint, not a sensor. |
 | 11 | [Circulation Valve](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-flow-valve) | Rotate the actual brass valve to select 0–100% circulation. Clear-pipe flow visualization responds continuously, pauses when closed, and reverses with the dial; exact keyboard values are supported. |
+| 12 | [Water Clock](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-water-clock) | A real 1–3600 second countdown. Tap its centre collar to start, pause or resume; water transfers between matched glass chambers and remaining time is preserved on pause. |
 
 ## Use
 

@@ -2,5 +2,6 @@ export const TARGET=63;
 export const ITEMS=[
 {"slug":"glass-habitat-switch","tag":"glass-habitat-switch","title":"Habitat Switch","kind":"Toggle","description":"A real lighting switch. The violet-and-gold specimen swims to its actual state, with independently rendered glass, reflections, and fin movement."},
 {"slug": "glass-specimen-count", "tag": "glass-specimen-count", "title": "Specimen Counter", "kind": "Stepper", "description": "A real 0–6 quantity counts live blue-green chromis. The transfer capsule enters and leaves over the rim; quiet idle swimming keeps every specimen in the tank."},
-{"slug": "glass-clarity-sweep", "tag": "glass-clarity-sweep", "title": "Clarity Sweep", "kind": "Slider", "description": "The direct magnetic cleaner is the slider thumb: precisely reveal the clean front glass behind it, with organic film returning on reversal."}
+{"slug": "glass-clarity-sweep", "tag": "glass-clarity-sweep", "title": "Clarity Sweep", "kind": "Slider", "description": "The direct magnetic cleaner is the slider thumb: precisely reveal the clean front glass behind it, with organic film returning on reversal."},
+{"slug": "glass-specimen-finder", "tag": "glass-specimen-finder", "title": "Specimen Finder", "kind": "Search", "description": "A native search field integrated into a clear observation channel, live local results, and an independently swimming clownfish that follows the caret."}
 ];

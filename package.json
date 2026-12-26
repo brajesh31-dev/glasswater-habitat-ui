@@ -45,6 +45,7 @@
     "./glass-password": "./controls/glass-password.js",
     "./glass-pearl-allocation": "./controls/glass-pearl-allocation.js",
     "./glass-puffer-strength": "./controls/glass-puffer-strength.js",
+    "./glass-reef-crop": "./controls/glass-reef-crop.js",
     "./glass-reef-school": "./controls/glass-reef-school.js",
     "./glass-sea-glass-contrast": "./controls/glass-sea-glass-contrast.js",
     "./glass-sea-glass-tags": "./controls/glass-sea-glass-tags.js",

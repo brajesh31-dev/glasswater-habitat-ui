@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-49 of 63 planned controls. This number describes the source catalog, not release status.
+50 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -68,6 +68,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 47 | [Octopus Format](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-octopus-format) | Three genuine native formatting toggles independently change the caller-supplied text preview and exact form marks. Three animated lower octopus arms flex into their corresponding keys; all marks may be combined and reversed. |
 | 48 | [Nudibranch Position](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-nudibranch-position) | Select a genuine bounded X/Y coordinate by dragging directly on the original observation dish, using the keyboard or editing native number fields. A lavender nudibranch turns, ripples its mantle and follows the target; a cancelled gesture restores the original coordinate. |
 | 49 | [Lanternfish Email](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-lanternfish-email) | Enter an actual native email field with syntax, pattern and optional required validation. A lanternfish swims into the visible channel and its photophores illuminate on valid syntax, reversing when input becomes invalid. No network or deliverability claim. |
+| 50 | [Sea Glass Contrast](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-sea-glass-contrast) | Choose two actual native foreground and background colors. Real sRGB luminance contrast and an exact text sample update immediately; two frosted original sea-glass discs change tint and exchange their physical seats when swapped. |
 
 ## Use
 

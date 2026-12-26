@@ -66,3 +66,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Glass Split Pane | `npm install @brajesh31-dev/glass-split-pane` | `<glass-split-pane>` |
 | Ammonite History | `npm install @brajesh31-dev/glass-ammonite-history` | `<glass-ammonite-history>` |
 | Specimen Seal Dialog | `npm install @brajesh31-dev/glass-specimen-seal` | `<glass-specimen-seal>` |
+| Kelp Week | `npm install @brajesh31-dev/glass-kelp-week` | `<glass-kelp-week>` |

@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-19 of 63 planned controls. This number describes the source catalog, not release status.
+20 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -38,6 +38,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 17 | [Optical Comparison](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-optical-compare) | Two aligned original underwater image layers appear through a brass optical frame. Drag its moving glass divider to reveal the precise split; the optical seam refracts the underlying images and responds to drag velocity before settling. Swap reverses the paired views. |
 | 18 | [Sample Date Register](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-date-register) | Three submerged ceramic date drums roll on independent brass spindles and release small rising bubbles. Actual native calendar values preserve leap-year and month boundaries. |
 | 19 | [Specimen Vial Order](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-vial-order) | Lift and tilt each glass vial along its rack; water sloshes with the drag, adjacent vials glide aside as a preview, and the exact order commits only on release. Keyboard movement and Undo remain available. |
+| 20 | [Chromatic Jellyfish](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-chromatic-jelly) | Choose a real hue for an original glass jellyfish aquarium. Continuous spectral mixing illuminates the independently moving moon jellyfish, whose bell pulses and oral arms lag behind the contraction; exact CSS color is submitted. |
 
 ## Use
 

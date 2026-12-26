@@ -15,11 +15,12 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-1 of 63 planned controls. This number describes the source catalog, not release status.
+2 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
 | 1 | [Habitat Switch](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-habitat-switch) | A real lighting switch. The violet-and-gold specimen swims to its actual state, with independently rendered glass, reflections, and fin movement. |
+| 2 | [Specimen Counter](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-specimen-count) | A real 0–6 quantity counts live blue-green chromis. The transfer capsule enters and leaves over the rim; quiet idle swimming keeps every specimen in the tank. |
 
 ## Use
 

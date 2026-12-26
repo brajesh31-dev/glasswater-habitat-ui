@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-4 of 63 planned controls. This number describes the source catalog, not release status.
+5 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -23,6 +23,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 2 | [Specimen Counter](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-specimen-count) | A real 0–6 quantity counts live blue-green chromis. The transfer capsule enters and leaves over the rim; quiet idle swimming keeps every specimen in the tank. |
 | 3 | [Clarity Sweep](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-clarity-sweep) | The direct magnetic cleaner is the slider thumb: precisely reveal the clean front glass behind it, with organic film returning on reversal. |
 | 4 | [Specimen Finder](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-specimen-finder) | A native search field integrated into a clear observation channel, live local results, and an independently swimming clownfish that follows the caret. |
+| 5 | [Habitat Tabs](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-habitat-tabs) | Real tab panels with one independently animated butterflyfish. It rises through an open shared water corridor, swims to the selected habitat, and settles. |
 
 ## Use
 

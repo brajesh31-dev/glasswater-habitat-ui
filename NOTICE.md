@@ -7,3 +7,5 @@ Observation vessel and royal gramma source artwork: original generated assets fo
 Design research examined public examples of aquatic material and interactive motion from other creators. This project uses its own brand, individual artwork and implementation.
 
 Specimen Counter adds two independent original generated WebPs: the champagne-metal oblong counting vessel and blue-green chromis. Their copies are embedded byte-for-byte in the counter module.
+
+Clarity Sweep includes its own original generated wide reef viewing vessel WebP. Its code-native algae texture is deterministically drawn locally, and its cleaner material is original CSS.

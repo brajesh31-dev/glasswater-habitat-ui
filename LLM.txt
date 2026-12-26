@@ -1,0 +1,3 @@
+# Glasswater Habitat UI
+Original single-file web components, target 63.
+Read catalog.js, docs/API.md, docs/DESIGN-SPEC.md and docs/CHOREOGRAPHY.md before implementation. Controls use actual form state; never delay state for a visual effect. No runtime network/dependencies. Original generated artwork provenance: NOTICE.md.

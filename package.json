@@ -36,6 +36,7 @@
     "./glass-manta-heading": "./controls/glass-manta-heading.js",
     "./glass-nautilus-steps": "./controls/glass-nautilus-steps.js",
     "./glass-ocean-lens": "./controls/glass-ocean-lens.js",
+    "./glass-octopus-format": "./controls/glass-octopus-format.js",
     "./glass-octopus-notice": "./controls/glass-octopus-notice.js",
     "./glass-optical-compare": "./controls/glass-optical-compare.js",
     "./glass-password": "./controls/glass-password.js",

@@ -35,6 +35,7 @@
     "./glass-ink-copy": "./controls/glass-ink-copy.js",
     "./glass-manta-heading": "./controls/glass-manta-heading.js",
     "./glass-nautilus-steps": "./controls/glass-nautilus-steps.js",
+    "./glass-nudibranch-position": "./controls/glass-nudibranch-position.js",
     "./glass-ocean-lens": "./controls/glass-ocean-lens.js",
     "./glass-octopus-format": "./controls/glass-octopus-format.js",
     "./glass-octopus-notice": "./controls/glass-octopus-notice.js",

@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-8 of 63 planned controls. This number describes the source catalog, not release status.
+9 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -27,6 +27,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 6 | [Buoy Check](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-buoy-check) | Release a hollow nacre sampling float to check the box; a tether lowers it again on unchecked. Original clear glass cube and float artwork. |
 | 7 | [Feeding Action](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-feeding-action) | A real action button with caller-owned busy state or a finite local feeding cycle. Two yellow tang specimens converge on the activated position. |
 | 8 | [Glass Fill Progress](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-fill-progress) | Actual supplied progress raises or drains a measured water level in an original clear vessel. A transient stream and meniscus settle into the exact value; demo adjustments never simulate a download. |
+| 9 | [Tethered Hold Confirm](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-hold-confirm) | The brass-and-porcelain seal moves down its guide shaft only while held. Release early to cancel; dock to confirm. Accessible untimed review and reversible Undo are included. |
 
 ## Use
 

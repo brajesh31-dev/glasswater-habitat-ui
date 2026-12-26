@@ -20,7 +20,7 @@ export class GlassSeaStarRating extends HTMLElement{
  canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
  .arms{position:absolute;inset:0}.arm{position:absolute;width:23%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;z-index:2;cursor:pointer;transform:translate(-50%,-50%);color:#526b61}
  .arm input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;touch-action:manipulation}
- .arm span{font:600 10px ui-monospace,monospace;display:grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#f9fbf4dd;border:1px solid #a5b8ad;position:absolute;top:0;right:1px;pointer-events:none}
+ .arm span{font:600 10px ui-monospace,monospace;display:grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#f9fbf4dd;border:1px solid #a5b8ad;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
  .arm[data-lit] span{border-color:#ba8d6a;background:#fff0e1;color:#86593c}
  .arm:has(input:focus-visible){outline:2px solid #426f65;outline-offset:3px}
  .arm:has(input:disabled){opacity:.55;cursor:not-allowed}

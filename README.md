@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-58 of 63 planned controls. This number describes the source catalog, not release status.
+59 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -77,6 +77,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 56 | [Specimen Seal Dialog](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-specimen-seal) | Lift an original ceramic closure to open a genuine native confirmation dialog with focus containment and Escape cancellation. Confirm seats the lid and changes the actual form state; Undo reverses the seal. |
 | 57 | [Kelp Week](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-kelp-week) | Select actual recurring weekdays over seven original glass propagation sockets. Each kelp frond extends and gently sways with its native checkbox; genuine weekday/weekend presets and Clear update the exact selected day set. |
 | 58 | [Dive Chronograph](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-dive-chronograph) | An original silver dive chronograph tracks real monotonic elapsed time. Tap its glass to start, pause or resume; capture measured cumulative laps, then reset with a genuine backward mechanical sweep. The exact elapsed milliseconds and laps are submitted. |
+| 59 | [Reading Loupe](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-reading-loupe) | Slide an original optical ring along the native range. Real caller-supplied sample text resizes from 75% to 200%, with accessible fine step controls and exact form value; the physical ring rolls with movement and returns on reset. |
 
 ## Use
 

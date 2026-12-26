@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-25 of 63 planned controls. This number describes the source catalog, not release status.
+26 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -44,6 +44,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 23 | [Seahorse Bookmark](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-seahorse-bookmark) | Touch the original aquatic habitat to save or remove a real bookmark state. A separate golden seahorse swims toward its holdfast, eases its curled tail around the branch, and releases back into the water when unchecked. |
 | 24 | [Anemone Disclosure](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-anemone-disclosure) | Open a native details panel directly from the original sea anemone. Its translucent tentacles expand and sway as the content becomes visible, then retract from their current state when closed. Keyboard, Escape and reduced-motion supported. |
 | 25 | [Cuttlefish Copy](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-ink-copy) | Touch the cuttlefish tank or copy button to copy an actual reference string. Only confirmed Clipboard API success triggers an underwater dispersing ink plume and reverse jet motion; denied access selects the text for manual copying. |
+| 26 | [Specimen Bubble Filter](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-bubble-filter) | Choose any combination of three native filter spheres. Each original shell, coral or seaweed specimen floats to the surface in a refractive bubble with buoyancy and small water ripples; deselection lowers independently and Clear reverses all. |
 
 ## Use
 

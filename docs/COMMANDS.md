@@ -36,3 +36,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Anemone Disclosure | `npm install @brajesh31-dev/glass-anemone-disclosure` | `<glass-anemone-disclosure>` |
 | Cuttlefish Copy | `npm install @brajesh31-dev/glass-ink-copy` | `<glass-ink-copy>` |
 | Specimen Bubble Filter | `npm install @brajesh31-dev/glass-bubble-filter` | `<glass-bubble-filter>` |
+| Ocean Lens Zoom | `npm install @brajesh31-dev/glass-ocean-lens` | `<glass-ocean-lens>` |

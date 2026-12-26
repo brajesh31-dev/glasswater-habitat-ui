@@ -36,4 +36,6 @@ Anemone Disclosure: hosted direct click and reverse verified; reserved summary h
 
 Cuttlefish Copy: hosted clipboard success verified from the native button; increased plume scale and decay time, tightened the physical reference rail gap, retained failure fallback. Narrow-width CI then found a 320px overflow; explicit grid and flex min-width constraints preserve the hit targets and actual text while preventing intrinsic textarea expansion.
 
+Ocean Lens Zoom: exact hosted 1–3× crop and reverse verified, corrected the radial mask to expose the authored grip texture and constrained rotated lens-marker geometry to eliminate narrow reduced-motion overflow.
+
 New controls should be designed as aquatic mechanisms FIRST, with a clear functional storyboard before producing code. Evaluate one at a time against the above gate. Complete and release this kit before beginning the next reference set.

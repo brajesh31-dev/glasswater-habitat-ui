@@ -45,3 +45,6 @@ Reef Color Loupe: actual turquoise and violet pixel samples manually verified, p
 Tidepool Scrubber: hosted actual seek and playback/pause verified; aligned visible pearl thumb with native endpoint geometry and made the foam boundary broken and organically curved instead of a flat white stroke.
 
 New controls should be designed as aquatic mechanisms FIRST, with a clear functional storyboard before producing code. Evaluate one at a time against the above gate. Complete and release this kit before beginning the next reference set.
+
+### Pearl Allocation and Message Bottle
+The pearl rail is a block-size hit surface aligned with the native slider, including touch and keyboard. Bottle export serializes caller-provided JSON into a local Blob, then raises the actual corked bottle through the open rim; return reverses that motion. The status states download initiation rather than claiming filesystem completion. Automated tests retrieve the real download and compare contents.

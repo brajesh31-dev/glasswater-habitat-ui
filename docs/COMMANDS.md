@@ -25,3 +25,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Coral Specimen Choice | `npm install @brajesh31-dev/glass-coral-choice` | `<glass-coral-choice>` |
 | Tide Band | `npm install @brajesh31-dev/glass-tide-band` | `<glass-tide-band>` |
 | Etched Specimen Label | `npm install @brajesh31-dev/glass-specimen-label` | `<glass-specimen-label>` |
+| Specimen File Intake | `npm install @brajesh31-dev/glass-file-intake` | `<glass-file-intake>` |

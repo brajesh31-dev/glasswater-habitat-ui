@@ -30,3 +30,6 @@ The application supplies the measured value through a clamped property or attrib
 
 ## 09 — Tethered Hold Confirm
 The actual weighted porcelain seal is suspended on a brass guide. Holding the control physically docks the seal over 1.1 seconds. Early release, cancellation, focus loss or hidden page cancels before confirmation, and the seal returns to suspension. Completed confirmation displays its docked state and exposes Undo. An untimed review/confirm/cancel path is available for users unable to hold; reduced motion preserves exact states and duration without shifting the seal until confirmation.
+
+## 10 — Density Target
+The vertical sample column is the actual native range, synchronized with an exact decimal entry. The glass hydrometer stem rises slightly as relative density increases and settles through an elastic return; it reverses from its current position. The number is explicitly a nominal target, never an invented sensor reading. Every 0.001 step and both boundaries are preserved in the form.

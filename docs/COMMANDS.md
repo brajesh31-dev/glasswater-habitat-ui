@@ -22,3 +22,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Density Target | `npm install @brajesh31-dev/glass-density-target` | `<glass-density-target>` |
 | Circulation Valve | `npm install @brajesh31-dev/glass-flow-valve` | `<glass-flow-valve>` |
 | Water Clock | `npm install @brajesh31-dev/glass-water-clock` | `<glass-water-clock>` |
+| Coral Specimen Choice | `npm install @brajesh31-dev/glass-coral-choice` | `<glass-coral-choice>` |

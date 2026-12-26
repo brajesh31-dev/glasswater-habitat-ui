@@ -41,3 +41,6 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 
 ## Tethered Hold Confirm
 `<glass-hold-confirm name="confirmed"></glass-hold-confirm>` exposes Boolean `checked` and `value`, numeric `duration` in milliseconds (500–5000), and read-only `holdProgress`. Confirm and Undo emit standard input/change and a corresponding composed custom event. Setting the value externally does not emit events. The untimed review path is equivalent to holding.
+
+## Density Target
+`<glass-density-target name="density" value="1.015"></glass-density-target>` exposes numeric `value` (1.000–1.030, snapped to 0.001) and fixed three-digit `displayValue`. The native vertical range and decimal number input are synchronized; input/change propagate on user interaction. The displayed float is illustrative, not a calibrated instrument.

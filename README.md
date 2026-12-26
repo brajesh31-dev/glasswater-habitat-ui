@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-29 of 63 planned controls. This number describes the source catalog, not release status.
+30 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -48,6 +48,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 27 | [Ocean Lens Zoom](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-ocean-lens) | Turn the actual optical ring to magnify an original mandarin dragonet photograph from 1.0 to 3.0 times using a true image crop. The mechanical ring and glass image scale ease together, with interruption, reversal and exact keyboard values. |
 | 28 | [Hermit Pagination](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-hermit-pagination) | Navigate five real content pages with accessible number and previous/next controls. An original hermit crab crosses its sandy aquarium, changing direction, walking its legs and disturbing sediment as the selected page changes. |
 | 29 | [Octopus Notice](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-octopus-notice) | Dismiss a real caller-supplied notice by touching the octopus aquarium or its close button. The original octopus withdraws into its own rock cave and comes back out on reopening; the notice becomes inaccessible immediately on dismissal. |
+| 30 | [Conch Volume](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-conch-volume) | Tap the original conch to play or pause a locally synthesized non-musical surf sound. Drag its moving wave rail to control real audio gain from silence to full volume; audio is off until explicitly enabled. |
 
 ## Use
 

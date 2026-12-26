@@ -57,3 +57,6 @@ Two aligned original illustrative observation images are actual separate layers.
 
 ## 18 — Sample Date Register
 Three native date-part controls occupy their own frosted cylindrical drums. Selecting a part rolls its actual value into the viewing window, showing the adjacent values quietly. Day is constrained to the exact Gregorian month/year; changing from a leap-year February 29 to a non-leap year settles at February 28. Rapid adjustments cancel each prior roll.
+
+## 19 — Specimen Vial Order
+Lift an individual vial by dragging it: the glass vessel travels above the rack, then the real ordered record changes at the target slot. Other vials slide to their new positions rather than being duplicated. Arrow keys move the selected vial, explicit move controls provide an alternative, and Undo restores the previous arrangement.

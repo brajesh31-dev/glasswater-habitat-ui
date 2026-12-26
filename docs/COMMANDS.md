@@ -38,3 +38,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Specimen Bubble Filter | `npm install @brajesh31-dev/glass-bubble-filter` | `<glass-bubble-filter>` |
 | Ocean Lens Zoom | `npm install @brajesh31-dev/glass-ocean-lens` | `<glass-ocean-lens>` |
 | Hermit Pagination | `npm install @brajesh31-dev/glass-hermit-pagination` | `<glass-hermit-pagination>` |
+| Octopus Notice | `npm install @brajesh31-dev/glass-octopus-notice` | `<glass-octopus-notice>` |

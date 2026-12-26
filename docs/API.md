@@ -47,3 +47,6 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 
 ## Circulation Valve
 `<glass-flow-valve name="flow" value="35"></glass-flow-valve>` accepts numeric `value` from 0–100, with integer percent steps and standard input/change events. The rotary gesture and keyboard operate the same underlying value. The illustration does not directly operate external hardware.
+
+## Water Clock
+`<glass-water-clock name="remaining" duration="15"></glass-water-clock>` has integer duration (1–3600 seconds), read-only `value` (remaining seconds), `running`, `remainingFraction`, and methods `start()`, `pause()`, `reset()`. Emits input per remaining-second update and a composed `complete` event once per completed countdown.

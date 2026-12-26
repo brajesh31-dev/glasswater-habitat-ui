@@ -16,8 +16,8 @@ The kit is a living aquarium collection, not a generic control catalog wearing g
 |---|---|---|
 | Etched Specimen Label | Dry plate and a simple wipe | New marine observation channel, separate original crawling nerite, physical moisture clearing and reversible target. |
 | Sample Date Register | Dry metal drum body and simple roll | New submerged glass chambers, cylindrical text roll, motion-specific bubbles and exact calendar logic. |
-| Circulation Valve | Flow indicators change rate abruptly | Continuous liquid inertia and pressure response, separate glass and tracer layers. |
-| Vial Order | Lift height and slide need stronger physical depth | Lift, tilt, reorder and settle with water motion; preserve accessible DOM ordering. |
+| Circulation Valve | Flow indicators change rate abruptly | Revised: continuous liquid inertia and dissipating pressure waves, with independently clipped tracers. |
+| Vial Order | Lift height and slide need stronger physical depth | Revised: velocity-dependent lift, tilt and slosh, preview reordering before commit, damped settle. Accessible DOM ordering remains exact. |
 | Water Clock | Static liquid edges | Displacement meniscus and actual transfer; pause freezes current water. |
 | Coral Choice | Capsule selection needs fluid response | Independent lift, fluid displacement, material lighting and settling. |
 | File Intake | Dry paper metaphor | A sealed aquatic record carrier inserted in the glass dock, local File state and ejection remain real. |

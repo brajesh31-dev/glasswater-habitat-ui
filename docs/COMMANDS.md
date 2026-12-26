@@ -69,3 +69,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Kelp Week | `npm install @brajesh31-dev/glass-kelp-week` | `<glass-kelp-week>` |
 | Dive Chronograph | `npm install @brajesh31-dev/glass-dive-chronograph` | `<glass-dive-chronograph>` |
 | Reading Loupe | `npm install @brajesh31-dev/glass-reading-loupe` | `<glass-reading-loupe>` |
+| Pipefish Motion | `npm install @brajesh31-dev/glass-pipefish-motion` | `<glass-pipefish-motion>` |

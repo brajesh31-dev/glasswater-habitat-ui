@@ -68,3 +68,6 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 
 ## Sample Date Register
 `<glass-date-register name="date" value="2026-12-26"></glass-date-register>` exposes an ISO date string between 1900 and 2100 inclusive. Invalid external assignments are ignored. Native part selectors clamp day on month/year changes; form reset restores initial date.
+
+## Specimen Vial Order
+`<glass-vial-order name="order"></glass-vial-order>` exposes a copy of the ordered unique IDs via `value`; an array or serialized array is accepted only if all four IDs are present exactly once. `move(id,slot)` moves a record and emits input/change. Form value is the ordered JSON array; reset restores the initial catalog order.

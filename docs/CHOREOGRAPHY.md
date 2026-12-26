@@ -51,3 +51,6 @@ The editable name is physically embedded in an original frosted-glass tag. As te
 
 ## 16 — Specimen File Intake
 The brass slot is the real file chooser and drop target. Valid selection lowers a physical paper record into its glass window, preserving its actual name and byte size. Invalid types or excessive size do not replace an existing valid record. Removal ejects the same paper; reset empties the dock. No data leaves the browser; the actual File object is held for the surrounding form.
+
+## 17 — Optical Comparison
+Two aligned original illustrative observation images are actual separate layers. The glass blade moves along the exact native range, with a brass grip and restrained reflection. Dragging reveals one image without scaling it; swapping reverses the source mapping without changing the split. Both extremes preserve full images, keyboard steps preserve exact percentages.

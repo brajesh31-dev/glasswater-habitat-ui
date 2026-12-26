@@ -44,3 +44,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Puffer Strength Meter | `npm install @brajesh31-dev/glass-puffer-strength` | `<glass-puffer-strength>` |
 | Manta Heading | `npm install @brajesh31-dev/glass-manta-heading` | `<glass-manta-heading>` |
 | Reef Color Loupe | `npm install @brajesh31-dev/glass-color-loupe` | `<glass-color-loupe>` |
+| Sea Glass Tags | `npm install @brajesh31-dev/glass-sea-glass-tags` | `<glass-sea-glass-tags>` |

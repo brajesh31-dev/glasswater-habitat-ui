@@ -58,3 +58,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Crab Tooltip | `npm install @brajesh31-dev/glass-crab-tooltip` | `<glass-crab-tooltip>` |
 | Octopus Format | `npm install @brajesh31-dev/glass-octopus-format` | `<glass-octopus-format>` |
 | Nudibranch Position | `npm install @brajesh31-dev/glass-nudibranch-position` | `<glass-nudibranch-position>` |
+| Lanternfish Email | `npm install @brajesh31-dev/glass-lanternfish-email` | `<glass-lanternfish-email>` |

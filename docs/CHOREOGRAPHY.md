@@ -42,3 +42,6 @@ The upper reservoir drains and the lower reservoir fills in proportion to elapse
 
 ## 13 — Coral Specimen Choice
 The real radio labels are three independent visual glass specimen capsules. Choosing one raises it from the common tray; its predecessor descends as a bronze carriage glides to the new station. A quick new choice redirects the same continuous motion. Exactly one radio stays checked, with native arrow-key navigation, reset, and reduced-motion endpoints.
+
+## 14 — Tide Band
+Two brass stops travel independently on opposite guide rods. The clear green band between their etched level lines represents the real permitted interval, not a sensor reading. Move either stop to narrow or expand the band; a five-point minimum gap prevents crossing. The native inputs provide exact keyboard values, and reduced motion removes the short collar transition.

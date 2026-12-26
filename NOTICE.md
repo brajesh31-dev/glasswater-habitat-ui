@@ -9,3 +9,5 @@ Design research examined public examples of aquatic material and interactive mot
 Specimen Counter adds two independent original generated WebPs: the champagne-metal oblong counting vessel and blue-green chromis. Their copies are embedded byte-for-byte in the counter module.
 
 Clarity Sweep includes its own original generated wide reef viewing vessel WebP. Its code-native algae texture is deterministically drawn locally, and its cleaner material is original CSS.
+
+Specimen Finder adds independent original generated observation-channel and ocellaris clownfish WebP assets. Both are retained in source and embedded byte-for-byte in the module.

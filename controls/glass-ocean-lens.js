@@ -11,13 +11,13 @@ export class GlassOceanLens extends HTMLElement{
  #internals=this.attachInternals();#zoom=1;#visual=1;#velocity=0;#raf=0;#last=0;#motion;#photo=new Image();#ctx;#pointer=null;#angle=0;#gesture=-135;#audio;#sound=false;
  constructor(){super();const s=this.attachShadow({mode:'open'});s.innerHTML=`
  <style>
- :host{display:block;width:min(100%,340px);font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:#34564e}*{box-sizing:border-box}
+ :host{display:block;width:min(100%,340px);min-width:0;max-width:100%;font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:#34564e}*{box-sizing:border-box}
  .outer{padding:9px 4px 5px}.head{display:flex;justify-content:space-between;gap:10px;margin:0 7px 7px;color:#55726a;font:650 10px system-ui;text-transform:uppercase;letter-spacing:.13em}
- .mount{width:min(100%,239px);aspect-ratio:1;position:relative;margin:0 auto;isolation:isolate;--angle:-135deg;border-radius:50%;background:radial-gradient(circle,#a0b7ad 0 59%,#677e78 60%,#e2ebe1 61%,#9daea4 63%,#f4f6e9 65%,#95aaa1 68%,#d9e3d9 70%,#e7eae0 92%,#8da59b 97%);box-shadow:0 9px 16px #36584e25,inset 0 1px 6px #fff}
+ .mount{width:min(100%,239px);aspect-ratio:1;position:relative;margin:0 auto;isolation:isolate;overflow:hidden;max-width:100%;--angle:-135deg;border-radius:50%;background:radial-gradient(circle,#a0b7ad 0 59%,#677e78 60%,#e2ebe1 61%,#9daea4 63%,#f4f6e9 65%,#95aaa1 68%,#d9e3d9 70%,#e7eae0 92%,#8da59b 97%);box-shadow:0 9px 16px #36584e25,inset 0 1px 6px #fff}
  .optic{position:absolute;inset:15%;overflow:hidden;border-radius:50%;background:#c7dacc;border:1px solid #668c81;box-shadow:inset 0 0 11px #264e4b5c,0 0 0 3px #456a5f40}
  canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
  .optic:after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 31% 20%,#fff0 64%,#43665d63 94%,#ddebe0 99%),linear-gradient(116deg,transparent 9%,#fff4 12%,transparent 16%,transparent 85%,#ecfff23a 89%,transparent 94%);pointer-events:none;mix-blend-mode:screen}
- .rotor{position:absolute;inset:5%;border-radius:50%;transform:rotate(var(--angle));pointer-events:none;background:repeating-conic-gradient(from 0deg,#d0dfd4 0 2deg,#708d82 2deg 3deg,#b6c9bd 3deg 5deg);mask:radial-gradient(circle,transparent 0 78%,#000 79% 95%,transparent 96%);opacity:.8}
+ .rotor{position:absolute;inset:5%;border-radius:50%;transform:rotate(var(--angle));pointer-events:none;background:repeating-conic-gradient(from 0deg,#d0dfd4 0 2deg,#708d82 2deg 3deg,#b6c9bd 3deg 5deg);mask:radial-gradient(circle closest-side,transparent 0 78%,#000 79% 95%,transparent 96%);opacity:.8}
  .index{position:absolute;inset:0;border-radius:50%;transform:rotate(var(--angle));pointer-events:none;z-index:2}.index i{position:absolute;left:calc(50% - 3px);top:4px;width:6px;height:15px;border-radius:4px;background:linear-gradient(#f7f0d6,#a98c55);box-shadow:0 1px 2px #36534d6b}
  .tick{position:absolute;left:calc(50% - 1px);top:0;width:2px;height:7px;transform-origin:1px calc(118px);background:#7a9789;pointer-events:none}
  input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:grab;z-index:5;touch-action:none;border-radius:50%}

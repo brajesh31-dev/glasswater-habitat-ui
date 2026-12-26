@@ -21,3 +21,6 @@ Selection immediately updates the real panel and state. The butterflyfish rises 
 
 ## 06 — Buoy Check
 A hollow pearlescent float is tethered inside the glass cube. Checking releases tether length: buoyancy raises the float, tiny independently timed air bubbles rise, and the status lamp lights. Unchecking shortens the tether and returns the float to its moored state. The actual native state changes immediately and direction reverses smoothly even midway; reduced motion shows the precise endpoint.
+
+## 07 — Feeding Action
+The activation position in the glass determines the local feed location. Food particles descend; the two tangs turn and swim toward the selected spot. While the actual local cycle or caller-owned busy flag is active, the native button is disabled. On completion the fish return to their separate resting stations. Keyboard activation uses center; reduced motion preserves busy/completion without animation. Reset cancels any pending local cycle.

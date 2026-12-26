@@ -31,3 +31,7 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 ## Buoy Check
 
 `glass-buoy-check`: checked boolean, string native form value, default false. Read-only floatHeight reports the animated vertical coordinate. User toggles with pointer, Space or native checkbox semantics.
+
+## Feeding Action
+
+`glass-feeding-action`: native button with actual busy state, integer count of completed local cycles as form value; caller may cancel the `action` event and manage `busy`, or use local finite cycle (duration 1800ms, configurable 500–10000ms). `complete` event supplies local completed count. Reset cancels pending work. No claim of external save/upload.

@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-52 of 63 planned controls. This number describes the source catalog, not release status.
+53 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -71,6 +71,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 50 | [Sea Glass Contrast](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-sea-glass-contrast) | Choose two actual native foreground and background colors. Real sRGB luminance contrast and an exact text sample update immediately; two frosted original sea-glass discs change tint and exchange their physical seats when swapped. |
 | 51 | [Coral Branch Check](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-coral-branch-check) | Three native child checkboxes on an original branching soft coral and one genuinely indeterminate parent. Separate branches illuminate and retract with the exact selected set; the parent selects or clears all. |
 | 52 | [Reef Crop](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-reef-crop) | Drag the actual glass optical crop frame over an original reef photograph, choose size, aspect and exact position, or load a local image. The real selected pixel preview and PNG download follow the selection; no upload or network dependency. |
+| 53 | [Urchin Shortcut](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-urchin-shortcut) | Record a real local keyboard chord only while the native button is armed. An original urchin extends independent radial spine sectors to respond to modifier keys; Escape and blur cancel, Clear resets, and the exact chord is submitted. No global registration. |
 
 ## Use
 

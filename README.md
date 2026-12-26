@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-47 of 63 planned controls. This number describes the source catalog, not release status.
+48 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -66,6 +66,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 45 | [Moonpool Date Span](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-date-span) | Choose two actual civil dates with native date fields and independently draggable floating markers in an original overhead moonpool. The highlighted water span follows the inclusive day count; bounds and ordering remain exact even across leap years. |
 | 46 | [Crab Tooltip](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-crab-tooltip) | Reveal a genuine accessible description through hover, focus or touch. An original porcelain crab emerges from its stone shelter and lifts the frosted annotation, then retreats when dismissed with Escape or pointer exit. |
 | 47 | [Octopus Format](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-octopus-format) | Three genuine native formatting toggles independently change the caller-supplied text preview and exact form marks. Three animated lower octopus arms flex into their corresponding keys; all marks may be combined and reversed. |
+| 48 | [Nudibranch Position](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-nudibranch-position) | Select a genuine bounded X/Y coordinate by dragging directly on the original observation dish, using the keyboard or editing native number fields. A lavender nudibranch turns, ripples its mantle and follows the target; a cancelled gesture restores the original coordinate. |
 
 ## Use
 

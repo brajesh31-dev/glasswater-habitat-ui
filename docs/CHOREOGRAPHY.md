@@ -45,3 +45,6 @@ The real radio labels are three independent visual glass specimen capsules. Choo
 
 ## 14 — Tide Band
 Two brass stops travel independently on opposite guide rods. The clear green band between their etched level lines represents the real permitted interval, not a sensor reading. Move either stop to narrow or expand the band; a five-point minimum gap prevents crossing. The native inputs provide exact keyboard values, and reduced motion removes the short collar transition.
+
+## 15 — Etched Specimen Label
+The editable name is physically embedded in an original frosted-glass tag. As text length grows, the condensation wipe travels across the plate, reversing on deletion. Exact entered text remains native and form-associated; required validation and clearing are genuine, and no storage or network write is implied.

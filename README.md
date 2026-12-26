@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-46 of 63 planned controls. This number describes the source catalog, not release status.
+47 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -65,6 +65,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 44 | [Thermal Conversion](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-thermal-conversion) | Adjust an actual water temperature by dragging the original clear capillary or entering a number. Real Celsius/Fahrenheit conversion retains canonical Celsius when switching units; the fluid level and hue settle naturally in both directions. |
 | 45 | [Moonpool Date Span](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-date-span) | Choose two actual civil dates with native date fields and independently draggable floating markers in an original overhead moonpool. The highlighted water span follows the inclusive day count; bounds and ordering remain exact even across leap years. |
 | 46 | [Crab Tooltip](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-crab-tooltip) | Reveal a genuine accessible description through hover, focus or touch. An original porcelain crab emerges from its stone shelter and lifts the frosted annotation, then retreats when dismissed with Escape or pointer exit. |
+| 47 | [Octopus Format](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-octopus-format) | Three genuine native formatting toggles independently change the caller-supplied text preview and exact form marks. Three animated lower octopus arms flex into their corresponding keys; all marks may be combined and reversed. |
 
 ## Use
 

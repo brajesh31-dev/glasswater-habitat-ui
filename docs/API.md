@@ -27,3 +27,7 @@ The visual state does not delay or modify the submitted value. Use `name` to inc
 ## Habitat Tabs
 
 `glass-habitat-tabs`: enum lagoon/grass/reef, default lagoon. Named slots for the actual tab panels; accessible roving focus, arrows/Home/End, form association, change event. Read-only specimenPosition and phase report the visual state.
+
+## Buoy Check
+
+`glass-buoy-check`: checked boolean, string native form value, default false. Read-only floatHeight reports the animated vertical coordinate. User toggles with pointer, Space or native checkbox semantics.

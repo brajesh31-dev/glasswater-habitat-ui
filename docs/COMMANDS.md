@@ -19,3 +19,4 @@ Umbrella: `npm install @brajesh31-dev/glasswater-habitat-ui`.
 | Feeding Action | `npm install @brajesh31-dev/glass-feeding-action` | `<glass-feeding-action>` |
 | Glass Fill Progress | `npm install @brajesh31-dev/glass-fill-progress` | `<glass-fill-progress>` |
 | Tethered Hold Confirm | `npm install @brajesh31-dev/glass-hold-confirm` | `<glass-hold-confirm>` |
+| Density Target | `npm install @brajesh31-dev/glass-density-target` | `<glass-density-target>` |

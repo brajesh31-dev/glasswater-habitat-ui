@@ -15,7 +15,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 - [License](#license)
 
 ## Catalog
-7 of 63 planned controls. This number describes the source catalog, not release status.
+8 of 63 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -26,6 +26,7 @@ An original, independently branded library of 63 planned aquatic controls. Each 
 | 5 | [Habitat Tabs](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-habitat-tabs) | Real tab panels with one independently animated butterflyfish. It rises through an open shared water corridor, swims to the selected habitat, and settles. |
 | 6 | [Buoy Check](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-buoy-check) | Release a hollow nacre sampling float to check the box; a tether lowers it again on unchecked. Original clear glass cube and float artwork. |
 | 7 | [Feeding Action](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-feeding-action) | A real action button with caller-owned busy state or a finite local feeding cycle. Two yellow tang specimens converge on the activated position. |
+| 8 | [Glass Fill Progress](https://brajesh31-dev.github.io/glasswater-habitat-ui/demo.html?control=glass-fill-progress) | Actual supplied progress raises or drains a measured water level in an original clear vessel. A transient stream and meniscus settle into the exact value; demo adjustments never simulate a download. |
 
 ## Use
 
